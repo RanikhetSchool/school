@@ -17,7 +17,7 @@ export const revalidate = 0;
 const page = async () => {
   const query = `
   query MyQuery {
-  almoraBlogs {
+  ranikhetBlogs {
     id
     mainImage {
       url
@@ -26,7 +26,7 @@ const page = async () => {
     slug
     shortDesc
   }
-   almoraHomes {
+   ranikhetHomes {
     event {
       id
       day
@@ -34,7 +34,6 @@ const page = async () => {
     }
   }
 }
-
 `;
 
   const res = (await server_query_function(query)) as BlogType;
@@ -42,7 +41,7 @@ const page = async () => {
 
   const query1 = `
   query MyQuery {
-  almoraHomes {
+  ranikhetHomes {
     homeGallery {
       homeGalleryImage {
         url
@@ -50,6 +49,7 @@ const page = async () => {
     }
   }
 }
+
 
   `;
 
@@ -66,9 +66,9 @@ const page = async () => {
       <ToppersResult />
       <Branches />
       <Gallery
-        image={response?.almoraHomes[0]?.homeGallery?.homeGalleryImage}
+        image={response?.ranikhetHomes[0]?.homeGallery?.homeGalleryImage}
       />
-      <Events blogs={res.almoraBlogs} events={res.almoraHomes[0]?.event} />
+      <Events blogs={res.ranikhetBlogs} events={res.ranikhetHomes[0]?.event} />
       <AdmissionEnquiry />
     </>
   );

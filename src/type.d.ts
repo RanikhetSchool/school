@@ -23,7 +23,7 @@ type homeGallery = {
 }[];
 
 type HomeType = {
-  almoraHomes: {
+  ranikhetHomes: {
     toppers: TopperType[];
     homeGallery: homeGalleryType;
   }[];
@@ -46,8 +46,8 @@ type Event = {
 };
 
 type BlogType = {
-  almoraBlogs: Blog[];
-  almoraHomes: {
+  ranikhetBlogs: Blog[];
+  ranikhetHomes: {
     event: Event[];
   }[];
 };

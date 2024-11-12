@@ -21,7 +21,7 @@ const Page = () => {
 
   const query = `
 query MyQuery {
-  almoraVideoGalleries {
+  ranikhetVideoGalleries {
     haldwaniVideo {
       id
       url
@@ -39,9 +39,9 @@ query MyQuery {
 
   async function getVideos() {
     const videos = await client_query_function(query);
-    setVideos(videos?.almoraVideoGalleries[0]?.haldwaniVideo?.url);
+    setVideos(videos?.ranikhetVideoGalleries[0]?.haldwaniVideo?.url);
     console.log(
-      videos?.almoraVideoGalleries[0]?.haldwaniVideo?.url,
+      videos?.ranikhetVideoGalleries[0]?.haldwaniVideo?.url,
       "🟢🟢🟢🟢🟢"
     );
   }

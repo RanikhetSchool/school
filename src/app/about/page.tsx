@@ -11,7 +11,7 @@ export default function Home() {
       <Banner
         source="/assets/image/about.jpg"
         title="About School"
-        description="Beersheba - Almora"
+        description="Beershiva - Ranikhet"
       />
       <About />
       <OurDesc />

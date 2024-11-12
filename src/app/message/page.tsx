@@ -9,7 +9,7 @@ const page = () => {
     <>
       <Banner
         title="Message"
-        description="Beersheba - Almora"
+        description="Beershiva - Ranikhet"
         source="/assets/image/aboutImage.jpg"
       />
       <FounderMessage />

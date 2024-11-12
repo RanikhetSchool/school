@@ -39,7 +39,7 @@ const Academics = () => {
                   Early Years
                 </p>
 
-                <Heading2 title="Beersheba School" />
+                <Heading2 title="Beershiva School" />
 
                 <p className="text-gray-600 mt-5">
                   In our Early Years program, we focus on providing a nurturing
@@ -73,7 +73,7 @@ const Academics = () => {
                   Elementry School
                 </p>
 
-                <Heading2 title="Beersheba School" />
+                <Heading2 title="Beershiva School" />
 
                 <p className="text-gray-600 mt-5">
                   At Beershiva School's Elementary School, we strive to ignite
@@ -107,7 +107,7 @@ const Academics = () => {
                   Middle School
                 </p>
 
-                <Heading2 title="Beersheba School" />
+                <Heading2 title="Beershiva School" />
 
                 <p className="text-gray-600 mt-5">
                   In Middle School, we empower students to explore and excel
@@ -141,7 +141,7 @@ const Academics = () => {
                   High School
                 </p>
 
-                <Heading2 title="Beersheba School" />
+                <Heading2 title="Beershiva School" />
 
                 <p className="text-gray-600 mt-5">
                   At Beershiva School's High School, we focus on academic
@@ -173,7 +173,7 @@ const Academics = () => {
                   Examination
                 </p>
 
-                <Heading2 title="Beersheba School" />
+                <Heading2 title="Beershiva School" />
 
                 <p className="text-gray-600 mt-5">
                   Examinations at Beershiva School are conducted with a

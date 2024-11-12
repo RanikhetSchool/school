@@ -10,7 +10,7 @@ const page = () => {
     <>
       <Banner
         title="Academics"
-        description="Beersheba - Almora"
+        description="Beershiva - Ranikhet"
         source="/assets/image/aboutImage.jpg"
       />
       <Sessions />

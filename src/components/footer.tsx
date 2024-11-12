@@ -71,8 +71,8 @@ const Footer = () => {
               height={40}
             />
             <p>
-              Beersheba Sr. Sec. School Bhawani Datt Parisar, Hira Dungri
-              N.T.D., Almora.
+              Beershiva Sr. Sec. School Bhawani Datt Parisar, Hira Dungri
+              N.T.D., Ranikhet.
             </p>
           </li>
           <li className="flex gap-5">
@@ -91,7 +91,7 @@ const Footer = () => {
               width={30}
               height={30}
             />
-            <p> beersheba_s@rediffmail.com</p>
+            <p> Beershiva_s@rediffmail.com</p>
           </li>
         </ul>
       </div>

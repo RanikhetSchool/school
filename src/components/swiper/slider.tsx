@@ -74,7 +74,7 @@ export default Slider;
   className={`${poppins.className} text-2xl lg:text-3xl font-semibold tracking-tight leading-snug text-center`}
 >
   <p>WELCOME TO</p>
-  <p>BEERSHEBA SCHOOL</p>
+  <p>Beershiva SCHOOL</p>
 </div>
 <div className="text-center text-white text-sm lg:text-base">
   <p>

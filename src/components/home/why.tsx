@@ -5,7 +5,7 @@ import Image from "next/image";
 const Why = () => {
   return (
     <section className="p-5 lg:p-10 ">
-      <Heading3 title="Why Beersheba School" />
+      <Heading3 title="Why Beershiva School" />
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="bg-[#DED4F2] rounded-md p-5 shadow-lg">
@@ -106,7 +106,7 @@ const Why = () => {
             />
           </div>
           <p className="my-3 text-white">
-            Enhancing school life at Beersheba with top-notch sports facilities
+            Enhancing school life at Beershiva with top-notch sports facilities
             and exceptional recruitment solutions.
           </p>
         </div>

@@ -11,7 +11,7 @@ const Video = () => {
 Since 1994"
         />
         <p className="text-gray-600 my-5">
-          Established in 1994, Beersheba School has been a leading educational
+          Established in 1994, Beershiva School has been a leading educational
           institution in Ranikhet, renowned for academic excellence and holistic
           development.
         </p>

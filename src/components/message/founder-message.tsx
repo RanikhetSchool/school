@@ -86,7 +86,7 @@ const FounderMessage = () => {
           <div className="flex flex-col lg:flex-row items-center gap-16 mt-10">
             <Image
               alt="founders"
-              src={"/assets/image/message almora.jpg"}
+              src={"/assets/image/principal.jpg"}
               width={500}
               height={400}
               className="rounded w-36 h-40 object-cover"
@@ -154,7 +154,7 @@ const FounderMessage = () => {
             </div>
           </div>
           <p className="mt-2 lg:px-10 text-lg">
-            We at Beersheba Senior Secondary School , believe to instill right
+            We at Beershiva Senior Secondary School , believe to instill right
             values in it&aposs students so that they develop a holistic
             personality and are ready to take on the challanges head on , once
             they step out of the gates of the school .
@@ -201,13 +201,13 @@ const FounderMessage = () => {
                 body and soul.”
               </p>
               <p className="pt-5">
-                Mr. Tilak Talwar, Management, Beersheba Group of Institutions -
+                Mr. Tilak Talwar, Management, Beershiva Group of Institutions -
                 Haldwani, Almora, Ranikhet & Chaukhutia
               </p>
             </div>
           </div>
           <p className="mt-2 lg:px-10 text-lg">
-            It is a matter of great pride that Beersheba Group of Institutions
+            It is a matter of great pride that Beershiva Group of Institutions
             has been awarded Education Excellence Award 2019. Our Focus on
             learning is child centric and child oriented. In our curriculum, the
             student is given the primary focus and is involved in the learning

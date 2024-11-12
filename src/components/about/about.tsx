@@ -13,7 +13,7 @@ const About = () => {
           About
         </p>
 
-        <Heading2 title="Beersheba School" />
+        <Heading2 title="Beershiva School" />
 
         <p className="text-gray-600 mt-5">
           Established in the heart of Ranikhet, Beershiva Sr. Sec School began

@@ -9,7 +9,7 @@ const OurDesc = () => {
     <section className="container mx-auto py-10 px-5 md:px-20">
       <Heading3 title="Milestones of Excellence" />
       <p className=" text-gray-600 mt-3 md:mt-5">
-        At Beersheba School, we take pride in our rich legacy of excellence,
+        At Beershiva School, we take pride in our rich legacy of excellence,
         supported by a vibrant community of alumni, advanced facilities, and a
         comprehensive library. We are dedicated to providing quality education
         and fostering holistic development, preparing students to excel in a
@@ -17,7 +17,7 @@ const OurDesc = () => {
       </p>
       <IconCard />
       <p className=" text-gray-600 mt-3 md:mt-5">
-        Beersheba School, located in Almora, was established on July 4, 1977, in
+        Beershiva School, located in Ranikhet, was established on July 4, 1977, in
         the heart of the city with an initial enrollment of only 60 children.
         This co-educational English Medium school was founded by the late Shri.
         and Smt. N.N.D. Bhatt. The school&apos;s origin, existence, and

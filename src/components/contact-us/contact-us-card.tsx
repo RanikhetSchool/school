@@ -32,13 +32,13 @@ const ContactUsCard = () => {
           </div>
           <div className="flex gap-5 my-3">
             <Mail size={25} />
-            <p className="">beersheba_s@rediffmail.com</p>
+            <p className="">Beershiva_s@rediffmail.com</p>
           </div>
           <div className="flex gap-5 my-3">
             <MapPin size={35} />
             <p>
-              Beersheba Sr. Sec. School Bhawani Datt Parisar, Hira Dungri
-              N.T.D., Almora.
+              Beershiva Sr. Sec. School Bhawani Datt Parisar, Hira Dungri
+              N.T.D., Ranikhet.
             </p>
           </div>
 
@@ -48,7 +48,7 @@ const ContactUsCard = () => {
             </div>
             <Link
               href={
-                "https://www.instagram.com/beersheba_hld?igsh=NDB5eXVjNHFkYm8w"
+                "https://www.instagram.com/Beershiva_hld?igsh=NDB5eXVjNHFkYm8w"
               }
             >
               <div className="flex justify-center items-center bg-white rounded-full p-3 hover:scale-105 duration-300 ">
@@ -66,7 +66,7 @@ const ContactUsCard = () => {
             </Link>
             <Link
               href={
-                "https://youtube.com/@beershebasr.sec.schoolhald5487?si=NgdB1efwKxqTI0Gp"
+                "https://youtube.com/@Beershivasr.sec.schoolhald5487?si=NgdB1efwKxqTI0Gp"
               }
             >
               <div className="flex justify-center items-center border  rounded-full p-3 hover:scale-105 duration-300 bg-white">

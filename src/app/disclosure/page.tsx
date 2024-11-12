@@ -29,7 +29,7 @@ const page = async () => {
       <Banner
         source="/assets/image/aboutImage.jpg"
         title="Disclosure"
-        description="Beersheba - Almora"
+        description="Beershiva - Ranikhet"
       />
 
       <section className="container p-5 lg:p-10">

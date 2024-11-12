@@ -10,7 +10,7 @@ const TopHeader = () => {
       <div className="flex gap-2 lg:gap-5 flex-col lg:flex-row">
         <div className="flex gap-2 items-center">
           <img src="/assets/image/email.svg" alt="email" />
-          <p>beersheba_s@rediffmail.com</p>
+          <p>Beershiva_s@rediffmail.com</p>
         </div>
         <div className="flex gap-2 items-center">
           <img src="/assets/image/call.svg" alt="call" />
@@ -22,7 +22,7 @@ const TopHeader = () => {
           <Link href="/registeration">Online Registration</Link>
         </p>
         <p>|</p>
-        <p>Almora</p>
+        <p>Ranikhet</p>
       </div>
     </div>
   );

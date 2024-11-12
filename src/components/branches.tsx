@@ -21,7 +21,7 @@ const Branches = () => {
             <h5
               className={`${poppins.className} text-lg lg:text-xl text-[#3B2565] pt-5 font-bold text-center`}
             >
-              Beersheba School
+              Beershiva School
             </h5>
             <p>Haldwani</p>
           </div>
@@ -37,9 +37,9 @@ const Branches = () => {
             <h5
               className={`${poppins.className} text-lg lg:text-xl text-[#3B2565] pt-5 font-bold text-center`}
             >
-              Beersheba Sr. Sec. School
+              Beershiva Sr. Sec. School
             </h5>
-            <p>Almora</p>
+            <p>Ranikhet</p>
           </div>
           <div className="rounded-xl  bg-white flex flex-col py-10 justify-center items-center">
             <Image

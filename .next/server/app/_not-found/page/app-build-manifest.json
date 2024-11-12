@@ -1,0 +1,20 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/[root of the server]__cc7c99._.css",
+      "static/chunks/node_modules__pnpm_5c9bdd._.js",
+      "static/chunks/src_da7ed6._.js",
+      "static/chunks/src_app_layout_tsx_6141ec._.js",
+      "static/chunks/78c17_next_dist_compiled_react_1a3dd2._.js",
+      "static/chunks/78c17_next_dist_compiled_react-dom_cjs_react-dom_development_1e5b0b.js",
+      "static/chunks/78c17_next_dist_compiled_react-dom_e7b906._.js",
+      "static/chunks/78c17_next_dist_compiled_f373fd._.js",
+      "static/chunks/78c17_next_dist_client_76c8bc._.js",
+      "static/chunks/78c17_next_dist_55787f._.js",
+      "static/chunks/90481_@swc_helpers_cjs_e55b81._.js",
+      "static/chunks/[turbopack]_dev_client_hmr-client_ts_3d5dbf._.js",
+      "static/chunks/78c17_next_dist_esm_build_templates_app-page_a2b3e4.js",
+      "static/chunks/78c17_next_dist_esm_build_templates_app-page_d0f9d0.js"
+    ]
+  }
+}

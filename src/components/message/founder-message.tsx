@@ -139,7 +139,7 @@ const FounderMessage = () => {
           <div className="flex flex-col lg:flex-row items-center gap-16 mt-10">
             <Image
               alt="founders"
-              src={"/assets/image/head al.jpg"}
+              src={"/assets/image/principal.jpg"}
               width={500}
               height={400}
               className="rounded w-36 h-40 object-cover"

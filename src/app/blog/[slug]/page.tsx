@@ -15,7 +15,7 @@ const page = async ({
   console.log(params.slug);
   const query = gql`
     query MyQuery {
-      almoraBlogs(where: { slug: "${params.slug}" }) {
+      ranikhetBlogs(where: { slug: "${params.slug}" }) {
         id
         mainImage {
           url
@@ -39,19 +39,19 @@ const page = async ({
         <Image
           width={1200}
           height={500}
-          src={response.almoraBlogs[0]?.mainImage.url}
+          src={response.ranikhetBlogs[0]?.mainImage.url}
           alt="banner"
           className="h-80 w-full object-cover object-center"
         />
 
         <h1 className="text-3xl font-bold mt-6">
-          {response.almoraBlogs[0]?.title}
+          {response.ranikhetBlogs[0]?.title}
         </h1>
 
         <div
           className="mt-6"
           dangerouslySetInnerHTML={{
-            __html: response.almoraBlogs[0]?.content?.html,
+            __html: response.ranikhetBlogs[0]?.content?.html,
           }}
         />
       </section>

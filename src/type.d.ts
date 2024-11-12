@@ -53,7 +53,7 @@ type BlogType = {
 };
 
 type SingleBlogType = {
-  almoraBlogs: {
+  ranikhetBlogs: {
     id: string;
     mainImage: {
       url: string;

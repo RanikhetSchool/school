@@ -18,8 +18,8 @@ const ToppersResult = () => {
   }, []);
 
   const query = `
-  query MyQuery {
-    almoraHomes {
+query MyQuery {
+    ranikhetHomes {
       toppers {
         class
         id
@@ -39,8 +39,8 @@ const ToppersResult = () => {
 
   async function toppers() {
     const response = (await client_query_function(query)) as HomeType;
-    setTopper(response.almoraHomes[0].toppers[0]);
-    setOtherTopper(response.almoraHomes[0].toppers[1]);
+    setTopper(response.ranikhetHomes[0].toppers[0]);
+    setOtherTopper(response.ranikhetHomes[0].toppers[1]);
   }
 
   console.log("testing");

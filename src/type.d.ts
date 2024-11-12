@@ -66,7 +66,7 @@ type SingleBlogType = {
 };
 
 type galleryType = {
-  almoraImageGalleries: {
+  ranikhetImageGalleries: {
     imageGallery: {
       imageCategoryName: string;
       image: {

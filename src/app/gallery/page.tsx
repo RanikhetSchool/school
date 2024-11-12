@@ -9,7 +9,7 @@ export const revalidate = 0;
 
 const query = `
 query MyQuery {
-  almoraImageGalleries {
+  ranikhetImageGalleries {
     imageGallery {
       imageCategoryName
       image {
@@ -23,7 +23,7 @@ query MyQuery {
 const page = async () => {
   const res = (await server_query_function(query)) as galleryType;
 
-  const images = res.almoraImageGalleries[0].imageGallery;
+  const images = res.ranikhetImageGalleries[0].imageGallery;
   // console.log("😒😒😒😒😒", images);
 
   return (

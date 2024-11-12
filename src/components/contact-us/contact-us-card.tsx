@@ -36,10 +36,7 @@ const ContactUsCard = () => {
           </div>
           <div className="flex gap-5 my-3">
             <MapPin size={35} />
-            <p>
-              Beershiva Sr. Sec. School Bhawani Datt Parisar, Hira Dungri
-              N.T.D., Ranikhet.
-            </p>
+            <p>NH 87, Chiliyanaula, Jaitha, Ranikhet Uttarakhand - 263645</p>
           </div>
 
           <div className="flex gap-5 mt-36">

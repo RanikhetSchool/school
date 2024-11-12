@@ -70,10 +70,7 @@ const Footer = () => {
               width={40}
               height={40}
             />
-            <p>
-              Beershiva Sr. Sec. School Bhawani Datt Parisar, Hira Dungri
-              N.T.D., Ranikhet.
-            </p>
+            <p>NH 87, Chiliyanaula, Jaitha, Ranikhet Uttarakhand - 263645</p>
           </li>
           <li className="flex gap-5">
             <Image

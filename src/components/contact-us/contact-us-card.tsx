@@ -45,7 +45,7 @@ const ContactUsCard = () => {
             </div>
             <Link
               href={
-                "https://www.instagram.com/Beershiva_hld?igsh=NDB5eXVjNHFkYm8w"
+                "https://www.instagram.com/beershiva_ranikhet?igsh=MW1hbHltenJuZ2tlZA=="
               }
             >
               <div className="flex justify-center items-center bg-white rounded-full p-3 hover:scale-105 duration-300 ">
@@ -54,22 +54,14 @@ const ContactUsCard = () => {
             </Link>
             <Link
               href={
-                "https://www.facebook.com/profile.php?id=100083542743919&mibextid=ZbWKwL"
+                "https://www.facebook.com/nndmbeershivaschoolranikhet?mibextid=ZbWKwL"
               }
             >
               <div className="flex justify-center items-center border border-white rounded-full p-3 hover:scale-105 duration-300 ">
                 <Facebook />
               </div>
             </Link>
-            <Link
-              href={
-                "https://youtube.com/@Beershivasr.sec.schoolhald5487?si=NgdB1efwKxqTI0Gp"
-              }
-            >
-              <div className="flex justify-center items-center border  rounded-full p-3 hover:scale-105 duration-300 bg-white">
-                <Youtube color="#3B2565" />
-              </div>
-            </Link>
+            
           </div>
 
           <div className="bg-white/10 rounded-full absolute -bottom-12 -right-12 z-10 w-64 h-64"></div>

@@ -39,7 +39,7 @@ const Branches = () => {
             >
               Beershiva Sr. Sec. School
             </h5>
-            <p>Ranikhet</p>
+            <p>Almora</p>
           </div>
           <div className="rounded-xl  bg-white flex flex-col py-10 justify-center items-center">
             <Image

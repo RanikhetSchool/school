@@ -10,7 +10,7 @@ const Footer = () => {
       <div className="flex justify-center items-center">
         <Link href={"/"}>
           <Image
-            src="/assets/image/logo.jpg"
+            src="/assets/image/logo-1.jpg"
             alt="logo"
             width={400}
             height={400}

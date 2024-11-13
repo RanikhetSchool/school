@@ -11,7 +11,7 @@ const Sessions = () => {
           <span className="text-[#3B2565] font-semibold">
             Beershiva School,
           </span>{" "}
-          Almora Ranikhet we stand for respect towards a learner. Our aim is to
+           Ranikhet we stand for respect towards a learner. Our aim is to
           impart to our student’s superior education in a safe environment which
           is conducive for creating academic and co-curricular excellence and
           empower our students with skills as critical thinking, problem

@@ -1,4 +1,5 @@
 import { poppins } from "@/utils/font";
+import { Facebook, Instagram } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -89,6 +90,21 @@ const Footer = () => {
               height={30}
             />
             <p> Beershiva_s@rediffmail.com</p>
+          </li>
+          <li>
+            <ul className="flex gap-2 items-center">
+              <Link href={"https://www.instagram.com/beershiva_ranikhet?igsh=MW1hbHltenJuZ2tlZA=="}>
+              <li>
+                <Instagram />
+              </li>
+              </Link>
+              <Link href={"https://www.facebook.com/nndmbeershivaschoolranikhet?mibextid=ZbWKwL"}>
+              <li>
+                <Facebook />
+              </li>
+              </Link>
+            
+            </ul>
           </li>
         </ul>
       </div>

@@ -31,7 +31,7 @@ const page = async () => {
       <Banner
         title="Gallery"
         description="Beershiva - Ramikhet"
-        source="/assets/image/gallery.jpg"
+        source="/assets/image/GALLERY.jpg"
       />
       <section className="container p-5 lg:p-10 ">
         <Heading3 title="Gallery" />

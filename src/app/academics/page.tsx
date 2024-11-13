@@ -11,7 +11,7 @@ const page = () => {
       <Banner
         title="Academics"
         description="Beershiva - Ranikhet"
-        source="/assets/image/aboutImage.jpg"
+        source="/assets/image/ACADEMICS.jpg"
       />
       <Sessions />
       <Uniform />

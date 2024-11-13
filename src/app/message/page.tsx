@@ -10,7 +10,7 @@ const page = () => {
       <Banner
         title="Message"
         description="Beershiva - Ranikhet"
-        source="/assets/image/aboutImage.jpg"
+        source="/assets/image/MESSGAE.jpg"
       />
       <FounderMessage />
       <Branches />

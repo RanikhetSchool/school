@@ -21,7 +21,7 @@ const Branches = () => {
             <h5
               className={`${poppins.className} text-lg lg:text-xl text-[#3B2565] pt-5 font-bold text-center`}
             >
-              Beershiva School
+                 Beersheba Sr. Sec. School
             </h5>
             <p>Haldwani</p>
           </div>
@@ -37,7 +37,7 @@ const Branches = () => {
             <h5
               className={`${poppins.className} text-lg lg:text-xl text-[#3B2565] pt-5 font-bold text-center`}
             >
-              Beershiva Sr. Sec. School
+              Beersheba School
             </h5>
             <p>Almora</p>
           </div>
@@ -52,7 +52,7 @@ const Branches = () => {
             <h5
               className={`${poppins.className} text-lg lg:text-xl text-[#3B2565] pt-5 font-bold text-center`}
             >
-              NNDM Beershiva School
+               Beershiva School
             </h5>
             <p>Ranikhet</p>
           </div>

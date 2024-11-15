@@ -25,18 +25,19 @@ const ContactUsCard = () => {
             <PhoneCall />
 
             <div>
-              <p>05962-358832 </p>
-              <p>+91-9389732948</p>
-              <p>+91-8273953906</p>
+              <p>6396569566</p>
+              <p>+91-7668135535</p>
+              <p>05966-220928</p>
             </div>
           </div>
           <div className="flex gap-5 my-3">
             <Mail size={25} />
-            <p className="">Beershiva_s@rediffmail.com</p>
+            <p className="">beershivaschool@gmail.com</p>
           </div>
           <div className="flex gap-5 my-3">
             <MapPin size={35} />
-            <p>NH 87, Chiliyanaula, Jaitha, Ranikhet Uttarakhand - 263645</p>
+            <p>Chilianaula, Ranikhet (Uttarakhand)
+            </p>
           </div>
 
           <div className="flex gap-5 mt-36">

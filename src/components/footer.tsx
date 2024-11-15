@@ -71,7 +71,7 @@ const Footer = () => {
               width={40}
               height={40}
             />
-            <p>NH 87, Chiliyanaula, Jaitha, Ranikhet Uttarakhand - 263645</p>
+            <p>Chilianaula, Ranikhet (Uttarakhand)</p>
           </li>
           <li className="flex gap-5">
             <Image
@@ -80,7 +80,7 @@ const Footer = () => {
               width={40}
               height={40}
             />
-            <p>05962-358832, +91-9389732948, +91-8273953906</p>
+            <p>6396569566, +91-7668135535, 05966-220928</p>
           </li>
           <li className="flex gap-5">
             <Image
@@ -89,7 +89,7 @@ const Footer = () => {
               width={30}
               height={30}
             />
-            <p> Beershiva_s@rediffmail.com</p>
+            <p> beershivaschool@gmail.com</p>
           </li>
           <li>
             <ul className="flex gap-2 items-center">

@@ -10,11 +10,11 @@ const TopHeader = () => {
       <div className="flex gap-2 lg:gap-5 flex-col lg:flex-row">
         <div className="flex gap-2 items-center">
           <img src="/assets/image/email.svg" alt="email" />
-          <p>Beershiva_s@rediffmail.com</p>
+          <p>beershivaschool@gmail.com</p>
         </div>
         <div className="flex gap-2 items-center">
           <img src="/assets/image/call.svg" alt="call" />
-          <p>05962-358832, +91-9389732948, +91-8273953906</p>
+          <p>6396569566, +91-7668135535, 05966-220928,</p>
         </div>
       </div>
       <div className="lg:flex gap-5 hidden">

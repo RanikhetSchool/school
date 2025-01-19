@@ -2,19 +2,56 @@ import Banner from "@/components/banner";
 import Branches from "@/components/branches";
 import FounderMessage from "@/components/message/founder-message";
 import Video from "@/components/video";
+import { server_query_function } from "@/lib/graphql";
 import React from "react";
 
-const page = () => {
+const page = async () => {
+  const query = `
+query MyQuery {
+  messages {
+    messages {
+      whoseMessage
+      quote
+      authorName
+      message {
+        html
+      }
+      image {
+        url
+      }
+    }
+  }
+}
+`;
+
+  const response = (await server_query_function(query)) as {
+    messages: [
+      {
+        messages: {
+          whoseMessage: string;
+          quote: string;
+          authorName: string;
+          message: {
+            html: string;
+          };
+          image: {
+            url: string;
+          };
+        }[];
+      }
+    ];
+  };
+
   return (
     <>
       <Banner
         title="Message"
-        description="Beershiva - Ranikhet"
-        source="/assets/image/MESSGAE.jpg"
+        description="BEERSHIVA - CHAUKHUTIA"
+        source="/assets/image/aboutImage.jpg"
       />
-      <FounderMessage />
+      <FounderMessage messages={response.messages[0].messages} />
       <Branches />
-      <Video source="/assets/image/rnikhet.mp4" />
+      <Video source="/assets/image/Beersheba Senior Secondary School, Haldwani-(1080p) (1).mp4" />
     </>
   );
 };

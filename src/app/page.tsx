@@ -15,60 +15,110 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 const page = async () => {
-  const query = `
+
+  const bannerVideoQuery = `
   query MyQuery {
-  ranikhetBlogs {
-    id
-    mainImage {
-      url
-    }
-     title
-    slug
-    shortDesc
-  }
-   ranikhetHomes {
-    event {
-      id
-      day
-      eventName
-    }
-  }
+ homes {
+   homeVideoBanner {
+     url
+   }
+ }
+}
+
+ `;
+ const videoBanner = (await server_query_function(
+   bannerVideoQuery
+ )) as homeBannerType;
+
+ type homeBannerType = {
+  homes: {
+    homeVideoBanner: {
+      url: string;
+    }[];
+  }[];
+};
+
+const featuredNewsQuery = `
+query MyQuery {
+ newsEvents(where: {featured: true}) {
+   id
+   newsHeading
+   newsImage {
+     url
+   }
+ }
 }
 `;
 
-  const res = (await server_query_function(query)) as BlogType;
-  // console.log(res);
+type NewsEventType = {
+  newsEvents: Array<{
+    id: string;
+    newsHeading: string;
+    newsImage: {
+      url: string;
+    };
+  }>;
+};
 
-  const query1 = `
-  query MyQuery {
-  ranikhetHomes {
-    homeGallery {
-      homeGalleryImage {
-        url
-      }
+
+const featuredResponse = (await server_query_function(
+  featuredNewsQuery
+)) as NewsEventType;
+
+
+const query = `
+query MyQuery {
+ranikhetBlogs {
+  id
+  mainImage {
+    url
+  }
+   title
+  slug
+  shortDesc
+}
+ ranikhetHomes {
+  event {
+    id
+    day
+    eventName
+  }
+}
+}
+
+`;
+
+const res = (await server_query_function(query)) as BlogType;
+console.log(res);
+
+const query1 = `
+query MyQuery {
+ranikhetHomes {
+  homeGallery {
+    homeGalleryImage {
+      url
     }
   }
 }
+}
+`;
 
-
-  `;
-
-  const response = (await server_query_function(query1)) as HomeType;
+const response = (await server_query_function(query1)) as HomeType;
 
   return (
     <>
-      <HeroSection />
-      <Video />
+   <HeroSection video={videoBanner.homes} />
+   <Video featured={featuredResponse.newsEvents} />
       <About />
       <MissionAndValues />
       <Academics />
       <Why />
       <ToppersResult />
       <Branches />
-      <Gallery
+     <Gallery
         image={response?.ranikhetHomes[0]?.homeGallery?.homeGalleryImage}
       />
-      <Events blogs={res.ranikhetBlogs} events={res.ranikhetHomes[0]?.event} />
+       <Events blogs={res.ranikhetBlogs} events={res.ranikhetHomes[0]?.event} />
       <AdmissionEnquiry />
     </>
   );

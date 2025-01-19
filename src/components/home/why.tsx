@@ -7,7 +7,7 @@ const Why = () => {
     <section className="p-5 lg:p-10 ">
       <Heading3 title="Why Beershiva School" />
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 mt-10">
         <div className="bg-[#DED4F2] rounded-md p-5 shadow-lg">
           <div className="flex justify-between items-center">
             <p className="text-[#3B2565] text-xl font-semibold decoration-[#3B2565] underline underline-offset-8">

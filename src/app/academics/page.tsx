@@ -1,9 +1,10 @@
-import AccountDetails from "@/components/academics/account-details";
+
 import Sessions from "@/components/academics/sessions";
 import TransferCertificate from "@/components/academics/transfer-certificate";
 import Uniform from "@/components/academics/uniform";
 import Banner from "@/components/banner";
 import React from "react";
+import ToppersResult from "../../components/home/toppers-result";
 
 const page = () => {
   return (
@@ -13,10 +14,10 @@ const page = () => {
         description="Beershiva - Ranikhet"
         source="/assets/image/ACADEMICS.jpg"
       />
+    <ToppersResult />
       <Sessions />
       <Uniform />
       {/* <TransferCertificate /> */}
-      <AccountDetails />
     </>
   );
 };

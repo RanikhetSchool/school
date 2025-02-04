@@ -19,7 +19,7 @@ export async function POST(req: Request, res: Response) {
 
   const service = google.sheets({ version: "v4", auth });
 
-  let range = ["Sheet2!A:M"];
+  let range = ["Ranikhet!A:M"];
 
   try {
     const body = await req.json();

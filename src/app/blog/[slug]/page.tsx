@@ -36,7 +36,7 @@ const page = async ({
   return (
     <>
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <Image
+        <img
           width={1200}
           height={500}
           src={response.ranikhetBlogs[0]?.mainImage.url}

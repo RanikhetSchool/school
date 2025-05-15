@@ -41,7 +41,7 @@ const { imageGallery } = await server_query_function(query) as {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div className="bg-white rounded-lg  overflow-hidden">
-        <Image
+        <img
           src={imageGallery?.banner?.url}
           alt={imageGallery?.heading}
           width={1920}
@@ -56,7 +56,7 @@ const { imageGallery } = await server_query_function(query) as {
             {imageGallery?.images.map((image, index) => (
                  <Link key={index} href={image.url} target="_blank" rel="noopener noreferrer">
                  <div className="relative group overflow-hidden rounded-lg">
-                     <Image
+                     <img
                          src={image.url}
                          alt={`Gallery image ${index + 1}`}
                          width={400}

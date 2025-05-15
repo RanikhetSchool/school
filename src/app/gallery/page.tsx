@@ -45,13 +45,12 @@ const page = async () => {
 
               <div className="flex flex-wrap items-center gap-5 justify-center md:justify-evenly py-5 md:py-10">
                 {img.image?.map((uri, i) => (
-                  <Image
+                  <img
                     key={i}
                     src={uri.url}
                     alt="gallery"
                     width={300}
                     height={300}
-                    objectFit="cover"
                     className="w-fit h-96 "
                   />
                 ))}

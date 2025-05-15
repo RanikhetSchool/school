@@ -9,7 +9,7 @@ const Footer = () => {
     <footer className="grid gap-5 lg:px-5 grid-cols-1 md:grid-cols-2 lg:grid-cols-4 py-10 lg:py-16 border-b">
       <div className="flex justify-center items-center">
         <Link href={"/"}>
-          <Image
+          <img
             src="/assets/image/logo-1.jpg"
             alt="logo"
             width={400}
@@ -65,7 +65,7 @@ const Footer = () => {
         </p>
         <ul className="flex flex-col gap-2 font-medium">
           <li className="flex gap-5">
-            <Image
+            <img
               src={"/assets/image/locaation.svg"}
               alt="location"
               width={40}
@@ -74,7 +74,7 @@ const Footer = () => {
             <p>Chilianaula, Ranikhet (Uttarakhand)</p>
           </li>
           <li className="flex gap-5">
-            <Image
+            <img
               src={"/assets/image/dark-call.svg"}
               alt="location"
               width={40}
@@ -83,7 +83,7 @@ const Footer = () => {
             <p>6396569566, +91-7668135535, 05966-220928</p>
           </li>
           <li className="flex gap-5">
-            <Image
+            <img
               src={"/assets/image/dark-email.svg"}
               alt="location"
               width={30}

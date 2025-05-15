@@ -42,7 +42,7 @@ and embark on a journey of transformative education.
               <CarouselItem key={index}>
           <Card className="border-none">
             <CardContent className="flex flex-col gap-4 p-4">
-              <Image
+              <img
                 src={item?.newsImage?.url}
                 alt="featured news"
                 width={400}

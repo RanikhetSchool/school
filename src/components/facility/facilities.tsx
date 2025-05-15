@@ -80,7 +80,6 @@ const Facilities = () => {
               width={600}
               height={300}
               className=" h-[300px] w-full object-cover"
-              quality={100}
             />
             <div className="grid grid-cols-2">
               <img

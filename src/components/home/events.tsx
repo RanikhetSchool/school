@@ -1,5 +1,7 @@
 //@ts-nocheck
 import React from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import {
   Carousel,
   CarouselContent,
@@ -7,9 +9,6 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import Image from "next/image";
-import Heading2 from "../heading2";
-import Link from "next/link";
 
 type EventsProps = {
   blogs: Blog[];
@@ -18,57 +17,83 @@ type EventsProps = {
 
 const Events = ({ blogs, events }: EventsProps) => {
   return (
-    <section className="p-5 lg:p-10 container bg-[#DED4F2] grid grid-cols-1 lg:grid-cols-2">
-      <div className="pt-5 ">
-        <Heading2 title="News & Events" />
-        <Carousel className="mt-10 overflow-hidden md:overflow-visible">
-          <CarouselContent>
-            {blogs.map((blog) => (
-              <CarouselItem className="md:basis-1/2 rounded-3xl" key={blog?.id}>
-                <div className=" bg-white w-72 lg:w-80">
-                  <img
-                    src={blog?.mainImage?.url}
-                    alt="events"
-                    width={400}
-                    height={150}
-                    className="h-60 w-80"
-                  />
+    <section className="bg-[#EAE2F8] py-16 lg:py-24">
+      <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        {/* Left Column: News & Events */}
+        <div className="lg:col-span-7">
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1E54] tracking-tight">
+              News &amp; Events
+            </h2>
+            <Link
+              href="/news-event"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#2B1E54] hover:text-[#F15A5A] transition-colors"
+            >
+              <span>View All</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
 
-                  <Link href={`/blog/${blog?.slug}`}>
-                    <h3 className="px-2 py-1 text-[#3B2565] text-2xl font-semibold tracking-tight leading-snug">
-                      {blog?.title}
-                    </h3>
-                  </Link>
+          <Carousel opts={{ align: "start" }} className="w-full">
+            <CarouselContent className="-ml-4">
+              {blogs?.map((blog) => (
+                <CarouselItem key={blog?.id} className="pl-4 md:basis-1/2">
+                  <div className="bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_-10px_rgba(43,30,84,0.08)] flex flex-col h-full">
+                    <div className="aspect-[16/10] w-full overflow-hidden bg-gray-100">
+                      <img
+                        src={blog?.mainImage?.url}
+                        alt={blog?.title || "News & Event"}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                    <div className="p-5 flex flex-col justify-between flex-1">
+                      <div>
+                        <Link href={`/blog/${blog?.slug}`}>
+                          <h3 className="text-sm sm:text-[15px] font-bold text-[#2B1E54] hover:text-[#F15A5A] leading-snug line-clamp-2 transition-colors">
+                            {blog?.title}
+                          </h3>
+                        </Link>
+                        <p className="text-xs text-[#6B6580] mt-2 line-clamp-1">
+                          {blog?.shortDesc}
+                        </p>
+                      </div>
+                      <Link
+                        href={`/blog/${blog?.slug}`}
+                        className="mt-4 inline-flex items-center gap-1 text-[11px] font-bold tracking-wider uppercase text-[#F15A5A] hover:text-[#d94343] transition-colors"
+                      >
+                        <span>READ MORE</span>
+                        <ArrowRight className="w-3 h-3" />
+                      </Link>
+                    </div>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <div className="flex justify-end gap-2 mt-4">
+              <CarouselPrevious className="static translate-y-0 w-9 h-9 rounded-full bg-white border-[#EDE9F5] text-[#2B1E54] shadow-sm hover:bg-[#F8F5FD]" />
+              <CarouselNext className="static translate-y-0 w-9 h-9 rounded-full bg-white border-[#EDE9F5] text-[#2B1E54] shadow-sm hover:bg-[#F8F5FD]" />
+            </div>
+          </Carousel>
+        </div>
 
-                  <p className="px-2 py-1 text-gray-600">{blog?.shortDesc}</p>
-                </div>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
-        </Carousel>
-      </div>
-      <div className="mt-5 flex justify-center items-center flex-col">
-        <Heading2 title="Upcoming Events" />
+        {/* Right Column: Upcoming Events */}
+        <div className="lg:col-span-5">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1E54] tracking-tight mb-6">
+            Upcoming Events
+          </h2>
 
-        <div className="pt-5">
-          <div className="rounded-3xl bg-white h-96 w-80 md:w-[28rem] overflow-y-auto">
+          <div className="bg-white rounded-2xl p-4 sm:p-5 shadow-[0_10px_30px_-10px_rgba(43,30,84,0.08)] max-h-[400px] overflow-y-auto space-y-2.5">
             {events?.map((event) => (
               <div
                 key={event?.id}
-                className="flex items-center text-[#3B2565] border-l-4 border-[#3B2565]  border-b-2"
+                className="flex items-center gap-3.5 p-2.5 rounded-xl border border-[#F2EFF8] hover:border-[#E2DBF2] transition-colors"
               >
-                <div className="bg-[#F8EF2E] w-28 py-1 px-2">
-                  <span className="text-lg lg:text-xl font-semibold">
-                    {event?.day}
-                  </span>
-                </div>
-                <div>
-                  <p className="text-xl font-semibold px-3">
-                    {event?.eventName}
-                  </p>
-                </div>
+                <span className="bg-[#F4ED2A] text-[#2B1E54] text-xs font-bold px-3 py-1.5 rounded-full shrink-0">
+                  {event?.day}
+                </span>
+                <p className="text-xs sm:text-sm font-semibold text-[#2B1E54] truncate">
+                  {event?.eventName}
+                </p>
               </div>
             ))}
           </div>

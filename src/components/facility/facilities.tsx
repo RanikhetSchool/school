@@ -67,47 +67,52 @@ const facilitiesData = [
 
 const Facilities = () => {
   return (
-    <section className="p-5 lg:p-10">
-      {facilitiesData.map((facility, index) => (
-        <div
-          key={index}
-          className="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-10"
-        >
-          <div className={`${index % 2 === 0 ? "order-1" : "lg:order-2"}`}>
-            <img
-              src={facility.images[0]}
-              alt={facility.title}
-              width={600}
-              height={300}
-              className=" h-[300px] w-full object-cover"
-            />
-            <div className="grid grid-cols-2">
-              <img
-                src={facility.images[1]}
-                alt={facility.title}
-                width={300}
-                height={300}
-                className="object-cover w-full"
-              />
-              <img
-                src={facility.images[2]}
-                alt={facility.title}
-                width={300}
-                height={300}
-                className=" w-full  object-cover"
-              />
-            </div>
-          </div>
-          <div
-            className={`flex justify-center flex-col gap-5 p-1 ${
-              index % 2 === 0 ? "order-2" : "lg:order-1"
-            }`}
-          >
-            <Heading2 title={facility.title} />
-            <p className="text-sm md:text-base">{facility.description}</p>
-          </div>
+    <section className="bg-[#FAF8FD] py-16 lg:py-24">
+      <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+        <div className="text-center max-w-2xl mx-auto mb-12">
+          <div className="w-10 h-1 bg-[#F15A5A] rounded-full mx-auto mb-3" />
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
+            Our Facilities
+          </h2>
+          <p className="text-xs sm:text-sm text-[#5A5570] mt-2.5">
+            Modern infrastructure and dedicated spaces designed to support
+            academic, creative, and physical growth.
+          </p>
         </div>
-      ))}
+
+        <div className="space-y-8">
+          {facilitiesData.map((facility, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-3xl p-6 sm:p-10 border border-[#F0ECF8] shadow-[0_12px_32px_-10px_rgba(43,30,84,0.06)]"
+            >
+              <span className="inline-block px-3.5 py-1 rounded-full bg-[#FDECEC] text-[#E04F5F] text-[10px] font-bold tracking-wider uppercase mb-3">
+                CAMPUS FACILITY
+              </span>
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#2B1E54] tracking-tight mb-3">
+                {facility.title}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#5A5570] leading-relaxed mb-6">
+                {facility.description}
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+                {facility.images.map((image, imgIndex) => (
+                  <div
+                    key={imgIndex}
+                    className="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 shadow-sm group"
+                  >
+                    <img
+                      src={image}
+                      alt={`${facility.title} ${imgIndex + 1}`}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   );
 };

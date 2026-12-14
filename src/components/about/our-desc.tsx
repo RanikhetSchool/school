@@ -1,115 +1,99 @@
 import React from "react";
-import Heading3 from "../heading3";
 import IconCard from "./icon-card";
 import { Eye, Goal } from "lucide-react";
-import { poppins } from "@/utils/font";
+
+const SCHOOL_INFO = [
+  { label: "Medium of Instruction", value: "English" },
+  { label: "Board Affiliated To", value: "C.B.S.E." },
+  { label: "Affiliation No.", value: "3530115" },
+  { label: "Affiliation Status", value: "1 April 2022 to 31 March 2027" },
+  { label: "Norms Followed for Fixing Fees", value: "As per State Government" },
+];
 
 const OurDesc = () => {
   return (
-    <section className="container mx-auto py-10 px-5 md:px-20">
-      <Heading3 title="Milestones of Excellence" />
-      <p className=" text-gray-600 mt-3 md:mt-5">
-        At Beershiva School, we take pride in our rich legacy of excellence,
-        supported by a vibrant community of alumni, advanced facilities, and a
-        comprehensive library. We are dedicated to providing quality education
-        and fostering holistic development, preparing students to excel in a
-        dynamic world.
-      </p>
-      <IconCard />
-      <p className=" text-gray-600 mt-3 md:mt-5">
-        Beershiva School, located in Ranikhet, was established on July 4, 1977, in
-        the heart of the city with an initial enrollment of only 60 children.
-        This co-educational English Medium school was founded by the late Shri.
-        and Smt. N.N.D. Bhatt. The school&apos;s origin, existence, and
-        development can be attributed to the unwavering efforts of the late Mr.
-        N.N.D. Bhatt.
-      </p>
-
-      <div className="max-w-4xl mx-auto ">
-        <table className="w-full my-10 text-[#3B2565] border-collapse">
-          <tr>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              Medium of Instruction :
-            </td>
-            <td className="border-2 border-[#3B2565] py-3 px-5">English</td>
-          </tr>
-          <tr>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              Board Affiliated to:
-            </td>
-            <td className="border-2 border-[#3B2565] py-3 px-5">C.B.S.E.</td>
-          </tr>
-          <tr>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              Affiliation No:
-            </td>
-            <td className="border-2 border-[#3B2565] py-3 px-5">3530115</td>
-          </tr>
-          <tr>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              Affiliation Status:
-            </td>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              1 April 2022 to 31 March 2027
-            </td>
-          </tr>
-          <tr>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              Medium of Instruction:
-            </td>
-            <td className="border-2 border-[#3B2565] py-3 px-5">English</td>
-          </tr>
-          <tr>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              Norms followed for Fixing Fees:
-            </td>
-            <td className="border-2 border-[#3B2565] py-3 px-5">
-              As per State Government
-            </td>
-          </tr>
-        </table>
-      </div>
-
-      <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 my-5">
-        <div className="">
-          <div className="flex gap-5 items-center">
-            <Goal size={60} className="text-[#DB2F2F]" />
-            <h5
-              className={`${poppins.className} text-[#3B2565] text-xl font-extrabold`}
-            >
-              Our Mission
-            </h5>
-          </div>
-          <p className="py-3 text-gray-600">
-            At Beershiva Sr. Sec School, Ranikhet, our mission is to foster a
-            nurturing and inclusive learning environment that empowers students
-            to reach their full potential. We strive to instill a passion for
-            learning, critical thinking skills, and values that prepare our
-            students to become responsible global citizens. Through innovative
-            teaching methods and a holistic educational approach, we aim to
-            cultivate lifelong learners equipped to tackle the challenges of a
-            dynamic world.
+    <section className="bg-white py-16 lg:py-24">
+      <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+        {/* Header */}
+        <div className="text-center max-w-2xl mx-auto">
+          <div className="w-10 h-1 bg-[#F15A5A] rounded-full mx-auto mb-3" />
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
+            Milestones of Excellence
+          </h2>
+          <p className="text-xs sm:text-sm text-[#5A5570] mt-3 leading-relaxed">
+            At Beersheba School, we take pride in our rich legacy of excellence,
+            supported by a vibrant community of alumni, advanced facilities, and
+            a comprehensive library.
           </p>
         </div>
-        <div className="">
-          <div className="flex gap-5 items-center">
-            <Eye size={60} className="text-[#DB2F2F]" />
-            <h5
-              className={`${poppins.className} text-[#3B2565] text-xl font-extrabold`}
-            >
-              Our Vision
-            </h5>
+
+        <div className="mt-10">
+          <IconCard />
+        </div>
+
+        <p className="max-w-4xl mx-auto text-center text-xs sm:text-sm text-[#5A5570] leading-relaxed mt-8">
+          Beersheba School, located in Ranikhet, was established in the heart of
+          the city with an initial enrollment of only 60 children. This
+          co-educational English Medium school was founded by the late Shri. and
+          Smt. N.N.D. Bhatt, whose unwavering efforts shaped the institution&apos;s
+          growth and legacy.
+        </p>
+
+        {/* School Information Table Card */}
+        <div className="max-w-4xl mx-auto mt-10 bg-white rounded-2xl border border-[#F0ECF8] shadow-[0_10px_30px_-10px_rgba(43,30,84,0.06)] overflow-hidden">
+          <table className="w-full text-left border-collapse">
+            <tbody>
+              {SCHOOL_INFO.map((row, index) => (
+                <tr
+                  key={row.label}
+                  className={index % 2 === 0 ? "bg-[#FAF8FD]" : "bg-white"}
+                >
+                  <td className="py-3.5 px-5 sm:px-6 text-xs sm:text-sm font-bold text-[#2B1E54] border-b border-[#F0ECF8] w-1/2">
+                    {row.label}
+                  </td>
+                  <td className="py-3.5 px-5 sm:px-6 text-xs sm:text-sm font-medium text-[#5A5570] border-b border-[#F0ECF8]">
+                    {row.value}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {/* Mission & Vision Cards */}
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
+          <div className="bg-[#EBE3FA] rounded-2xl p-7 sm:p-8">
+            <div className="w-12 h-12 rounded-xl bg-white shadow-sm flex items-center justify-center mb-5">
+              <Goal className="w-6 h-6 text-[#F15A5A]" />
+            </div>
+            <h3 className="text-xl font-extrabold text-[#2B1E54] mb-3">
+              Our Mission
+            </h3>
+            <p className="text-xs sm:text-sm text-[#4A4363] leading-relaxed">
+              At Beershiva Sr. Sec School, Ranikhet, our mission is to foster a
+              nurturing and inclusive learning environment that empowers students
+              to reach their full potential. We strive to instill a passion for
+              learning, critical thinking skills, and values that prepare our
+              students to become responsible global citizens.
+            </p>
           </div>
-          <p className="py-3 text-gray-600">
-            At Beershiva School, we envision a future where every student is
-            empowered to achieve their full potential. We strive to cultivate a
-            dynamic learning environment that fosters curiosity, creativity, and
-            critical thinking. Our goal is to inspire lifelong learners who
-            embrace diversity, uphold integrity, and contribute positively to
-            society. Through innovative education and holistic development, we
-            aim to nurture responsible global citizens equipped to thrive in an
-            ever-changing world.
-          </p>
+
+          <div className="bg-[#341E63] text-white rounded-2xl p-7 sm:p-8">
+            <div className="w-12 h-12 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center mb-5">
+              <Eye className="w-6 h-6 text-[#F15A5A]" />
+            </div>
+            <h3 className="text-xl font-extrabold text-white mb-3">
+              Our Vision
+            </h3>
+            <p className="text-xs sm:text-sm text-white/85 leading-relaxed">
+              Our vision at Beershiva Sr. Sec School, Ranikhet, is to be a
+              beacon of educational excellence, recognized for our commitment to
+              academic rigor, innovation, and character development. We envision
+              a vibrant community where students are inspired to excel
+              academically, embrace diversity, and contribute positively to
+              society.
+            </p>
+          </div>
         </div>
       </div>
     </section>

@@ -31,14 +31,6 @@ export default function RootLayout({
         <Marque />
         {children}
         <Footer />
-        <div className="p-5">
-          <p className={`${poppins.className} text-center font-medium`}>
-            @Copyright 2024 All Rights Reserved
-          </p>
-          <p className={`${poppins.className} text-center font-medium`}>
-            <Link href={"https://preettech.com/"}>Developed by Preet Tech</Link>
-          </p>
-        </div>
       </body>
     </html>
   );

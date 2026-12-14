@@ -22,55 +22,67 @@ const FounderMessage = ({
   }[];
 }) => {
   return (
-    <section className="container p-2 lg:p-10">
-      <Tabs
-        defaultValue={messages[0]?.whoseMessage}
-        className="w-full lg:flex gap-5 shadow-lg rounded-xl lg:p-10"
-      >
-        <TabsList className="lg:flex flex-col h-full w-full lg:w-fit">
-          {messages?.map((message, index) => (
-            <TabsTrigger
-              key={index}
-              value={message?.whoseMessage}
-              className="py-3"
-            >
-              {message?.whoseMessage}
-            </TabsTrigger>
-          ))}
-        </TabsList>
-        {messages?.map((message, index) => (
-          <TabsContent
-            value={message?.whoseMessage}
-            className="p-5 w-full"
-            key={index}
-          >
-            <div className="text-center">
-              <Heading3 title={message?.whoseMessage} />
-            </div>
+    <section className="bg-[#FAF8FD] py-16 lg:py-24">
+      <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+        <Tabs
+          defaultValue={messages[0]?.whoseMessage}
+          className="w-full lg:flex gap-8 bg-white border border-[#F0ECF8] shadow-[0_20px_50px_-15px_rgba(43,30,84,0.08)] rounded-3xl p-6 sm:p-10"
+        >
+          <TabsList className="lg:flex flex-col h-full w-full lg:w-64 shrink-0 bg-[#F4F1FA] p-2 rounded-2xl gap-1.5">
+            {messages?.map((message, index) => (
+              <TabsTrigger
+                key={index}
+                value={message?.whoseMessage}
+                className="w-full justify-start text-left px-4 py-3 rounded-xl text-xs sm:text-sm font-bold text-[#2B1E54] data-[state=active]:bg-[#3B236E] data-[state=active]:text-white transition-all"
+              >
+                {message?.whoseMessage}
+              </TabsTrigger>
+            ))}
+          </TabsList>
 
-            <div className="flex flex-col lg:flex-row items-center gap-16 mt-10">
-              <div className="bg-gray-200 px-5 lg:px-5 py-5 relative">
-                <p className="max-w-sm text-[#3B2565] text-lg">
-                  “{message?.quote}”
-                </p>
-                <p className="pt-5">{message?.authorName}</p>
+          {messages?.map((message, index) => (
+            <TabsContent
+              value={message?.whoseMessage}
+              className="w-full mt-6 lg:mt-0"
+              key={index}
+            >
+              <div className="mb-8">
+                <div className="w-10 h-1 bg-[#F15A5A] rounded-full mb-3" />
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1E54] tracking-tight">
+                  {message?.whoseMessage}
+                </h2>
               </div>
 
-              <img
-                alt="founders"
-                src={message?.image?.url}
-                width={600}
-                height={500}
-                className="rounded w-96 h-52 object-contain"
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-7 bg-[#EBE3FA] rounded-2xl p-6 sm:p-8 relative">
+                  <Quote className="w-8 h-8 text-[#F15A5A] mb-3 opacity-80" />
+                  <p className="text-[#2B1E54] text-base sm:text-lg font-medium leading-relaxed">
+                    &ldquo;{message?.quote}&rdquo;
+                  </p>
+                  <p className="pt-4 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#F15A5A]">
+                    — {message?.authorName}
+                  </p>
+                </div>
+
+                <div className="lg:col-span-5 flex justify-center">
+                  <div className="w-64 sm:w-72 aspect-[3/4] rounded-2xl overflow-hidden shadow-md border-4 border-white bg-[#FAF8FD]">
+                    <img
+                      alt={message?.authorName || "Founder"}
+                      src={message?.image?.url}
+                      className="w-full h-full object-cover object-top"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div
+                className="mt-8 text-sm sm:text-base text-[#5A5570] leading-relaxed space-y-4"
+                dangerouslySetInnerHTML={{ __html: message?.message?.html }}
               />
-            </div>
-            <div
-              className="mt-10 lg:px-10 text-lg"
-              dangerouslySetInnerHTML={{ __html: message?.message?.html }}
-            ></div>
-          </TabsContent>
-        ))}
-      </Tabs>
+            </TabsContent>
+          ))}
+        </Tabs>
+      </div>
     </section>
   );
 };

@@ -4,109 +4,50 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React from "react";
 
+const navItems = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Message", href: "/message" },
+  { label: "Academic", href: "/academics" },
+  { label: "Facility", href: "/facility" },
+  { label: "Photo Gallery", href: "/image-gallery" },
+  { label: "Video Gallery", href: "/video-gallery" },
+  { label: "TC Verify", href: "/tc-verify" },
+];
+
 const Nav = () => {
   const path = usePathname();
 
   return (
-    <ul className=" hidden lg:flex justify-between items-center gap-5 text-primary ">
-      <Link href={"/"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Home
-        </li>
-      </Link>
-      <Link href={"/about"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/about"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          About
-        </li>
-      </Link>
-      <Link href={"/message"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/message"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Message
-        </li>
-      </Link>
-      <Link href={"/academics"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/academics"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Academic
-        </li>
-      </Link>
-      <Link href={"/facility"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/facility"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Facility
-        </li>
-      </Link>
-      <Link href={"/image-gallery"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/image-gallery"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Photo Gallery
-        </li>
-      </Link>
-      <Link href={"/video-gallery"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/video-gallery"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Video Gallery
-        </li>
-      </Link>
+    <nav className="hidden lg:flex items-center gap-2 xl:gap-3 text-sm">
+      <ul className="flex items-center gap-1 xl:gap-2">
+        {navItems.map((item) => {
+          const isActive = path === item.href;
+          return (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                className={cn(
+                  "px-3 py-1.5 rounded-md transition-colors whitespace-nowrap",
+                  isActive
+                    ? "bg-[#FDECEC] text-[#E85050] font-semibold"
+                    : "text-[#3B2565] hover:text-[#E85050] font-medium"
+                )}
+              >
+                {item.label}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
 
-      <Link href={"/registeration"}>
-        <li
-          className={cn(
-            "hover:text-[#DB2F2F] text-[#3B2565]",
-            path === "/disclosure"
-              ? "underline text-[#DB2F2F] underline-offset-8 decoration-2 decoration-[#DB2F2F]"
-              : ""
-          )}
-        >
-          Register
-        </li>
+      <Link
+        href="/registeration"
+        className="ml-2 bg-[#3B2565] hover:bg-[#2B1A4A] text-white text-xs font-semibold uppercase tracking-wider px-5 py-2 rounded-full transition-colors whitespace-nowrap"
+      >
+        Register
       </Link>
-    </ul>
+    </nav>
   );
 };
 

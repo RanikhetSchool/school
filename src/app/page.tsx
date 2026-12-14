@@ -1,4 +1,3 @@
-import AdmissionEnquiry from "@/components/admission-enquiry";
 import Branches from "@/components/branches";
 import About from "@/components/home/about";
 import Academics from "@/components/home/academics";
@@ -119,7 +118,6 @@ const response = (await server_query_function(query1)) as HomeType;
         image={response?.ranikhetHomes[0]?.homeGallery?.homeGalleryImage}
       />
        <Events blogs={res.ranikhetBlogs} events={res.ranikhetHomes[0]?.event} />
-      <AdmissionEnquiry />
     </>
   );
 };

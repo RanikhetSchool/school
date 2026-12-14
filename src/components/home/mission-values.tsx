@@ -1,114 +1,110 @@
 import React from "react";
-import Heading3 from "../heading3";
-import Image from "next/image";
-import { poppins } from "@/utils/font";
-import { CircleCheckBig } from "lucide-react";
+import { ShieldCheck, CheckCircle2, TrendingUp } from "lucide-react";
 
 const MissionAndValues = () => {
   return (
-    <section className="container p-2 lg:p-10">
-      <Heading3 title=" Vision & Our Values" />
+    <section className="bg-white py-16 lg:py-24">
+      <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
+        {/* Section Header */}
+        <div className="text-center max-w-2xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
+            Vision &amp; Our Values
+          </h2>
+          <div className="w-10 h-1 bg-[#F15A5A] rounded-full mx-auto mt-3 mb-4" />
+          <p className="text-xs sm:text-sm text-[#6B6580] leading-relaxed">
+            Nurturing the leaders of tomorrow through a balanced approach to
+            academic excellence and moral character.
+          </p>
+        </div>
 
-      <div className="my-5 p-2 lg:p-10 grid grid-cols-2 lg:grid-cols-4 gap-2">
-        <div className="col-span-2 p-3 lg:p-5 rounded-lg bg-[#D6C9EF]/80">
-          <div className="flex gap-5 items-center">
-            <img
-              src={"/assets/image/accountability (2) 1.png"}
-              alt="logo Mission and Values"
-              width={60}
-              height={60}
-            />
-            <h4
-              className={`${poppins.className} text-[#3B2565] text-lg font-bold underline underline-offset-4 text-balance`}
-            >
-              Our Core Values
-            </h4>
-          </div>
-          <p className="text-[#3B2565] lg:text-base my-3 font-medium">
-            At Beershiva School, we are committed to fostering a nurturing and
-            inclusive environment where every student can thrive. We emphasize
-            the importance of holistic development, ensuring that our students
-            are well-prepared for the challenges of the future.
-          </p>
-          <div className="text-[#3B2565] ">
-            <div className="flex gap-5 items-center my-2">
-              <CircleCheckBig size={20} color="#DE4848" />{" "}
-              <p className="text-base">Honesty and Respect</p>
+        {/* Bento Grid */}
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-5">
+          {/* Row 1: Our Core Values */}
+          <div className="lg:col-span-6 bg-[#EBE3FA] rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div className="w-10 h-10 rounded-xl bg-white shadow-sm flex items-center justify-center mb-5">
+                <ShieldCheck className="w-5 h-5 text-[#F15A5A]" />
+              </div>
+              <h3 className="text-xl font-extrabold text-[#2B1E54] mb-2.5">
+                Our Core Values
+              </h3>
+              <p className="text-xs sm:text-sm text-[#4A4363] leading-relaxed mb-6">
+                At Beershiva School, we are committed to fostering a nurturing
+                and inclusive environment where every student can thrive.
+              </p>
             </div>
-            <div className="flex gap-5 items-center my-2">
-              <CircleCheckBig size={20} color="#DE4848" />{" "}
-              <p className="text-base"> Creativity and Excellence</p>
+
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span className="bg-white rounded-full px-3.5 py-1.5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#2B1E54] shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#F15A5A]" />
+                <span>Honesty &amp; Respect</span>
+              </span>
+              <span className="bg-white rounded-full px-3.5 py-1.5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#2B1E54] shadow-sm">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#F15A5A]" />
+                <span>Excellence</span>
+              </span>
             </div>
           </div>
-        </div>
-        <div className="col-span-2 lg:col-span-1">
-          <img
-            src={"/assets/image/vision r.jpg"}
-            alt="About"
-            width={250}
-            height={200}
-            className=" w-full h-80 flex rounded-md justify-center items-center"
-          />
-        </div>
-        <div className="col-span-2 lg:col-span-1 p-5 rounded-lg bg-[#D6C9EF]/80 text-[#3B2565]">
-          <div className="flex gap-5 items-center">
+
+          {/* Row 1: OUR VISION Image */}
+          <div className="lg:col-span-3 relative rounded-2xl overflow-hidden min-h-[240px]">
             <img
-              src={"/assets/image/ep_view.png"}
-              alt="logo Mission and Values"
-              width={60}
-              height={60}
+              src="/assets/image/vision r.jpg"
+              alt="Our Vision"
+              className="w-full h-full object-cover"
             />
-            <h4
-              className={`${poppins.className} text-[#3B2565] text-lg font-bold underline underline-offset-4 text-balance`}
-            >
-              Our Vision
-            </h4>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+            <span className="absolute bottom-4 left-4 text-white font-extrabold text-sm tracking-wide uppercase">
+              OUR VISION
+            </span>
           </div>
-          <p className="text-[rgb(59,37,101)] text-sm lg:text-base my-3">
-            At Beershiva School, we envision empowering every student to achieve
-            their fullest potential. We aim to cultivate lifelong learners who
-            are innovative, compassionate, and equipped with the skills to
-            thrive in a rapidly changing world.
-          </p>
-        </div>
-        <div className="col-span-2">
-          <img
-            src={
-              "/assets/image/mission r.jpg"
-            }
-            alt="About"
-            width={600}
-            height={300}
-            className="h-80 w-full flex justify-center object-cover items-center rounded-md"
-          />
-        </div>
-        <div className="col-span-2 p-3 rounded-lg bg-[#D6C9EF]/80">
-          <div className="flex gap-5 items-center">
-            <img
-              src={"/assets/image/Vector-icon.png"}
-              alt="logo Mission and Values"
-              width={60}
-              height={60}
-            />
-            <h4
-              className={`${poppins.className}text-[#3B2565] text-lg font-bold underline underline-offset-4 text-balance`}
-            >
-              Our Mission
-            </h4>
-          </div>
-          <p className="text-[#3B2565] text-sm lg:text-base my-3">
-            Our mission at Beershiva School is to provide a comprehensive and
-            holistic education that nurtures academic excellence, personal
-            growth, and social responsibility. We are dedicated to fostering a
-            supportive and inclusive environment where students can explore
-            their passions and develop the skills needed for future success.
-          </p>
-          <div className="text-[#3B2565] ">
-            <div className="flex gap-5 items-center my-2">
-              <CircleCheckBig color="#DE4848" /> <p> Comprehensive Education</p>
+
+          {/* Row 1: Vision Details */}
+          <div className="lg:col-span-3 bg-white rounded-2xl p-6 sm:p-7 border border-[#F0ECF8] shadow-[0_8px_30px_-10px_rgba(43,30,84,0.06)] flex flex-col">
+            <div className="w-10 h-10 rounded-xl bg-[#FEF2F2] flex items-center justify-center mb-5">
+              <CheckCircle2 className="w-5 h-5 text-[#F15A5A]" />
             </div>
-            <div className="flex gap-5 items-center my-2">
-              <CircleCheckBig color="#DE4848" /> <p>Personal Growth</p>
+            <h3 className="text-base sm:text-lg font-extrabold text-[#2B1E54] mb-2">
+              Vision Details
+            </h3>
+            <p className="text-xs text-[#6B6580] leading-relaxed">
+              At Beershiva School, we are committed to fostering a nurturing
+              environment.
+            </p>
+          </div>
+
+          {/* Row 2: OUR MISSION Image */}
+          <div className="lg:col-span-5 relative rounded-2xl overflow-hidden min-h-[220px]">
+            <img
+              src="/assets/image/mission r.jpg"
+              alt="Our Mission"
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+            <span className="absolute bottom-4 left-4 text-white font-extrabold text-sm tracking-wide uppercase">
+              OUR MISSION
+            </span>
+          </div>
+
+          {/* Row 2: Our Mission Dark Card */}
+          <div className="lg:col-span-7 bg-[#3B236E] rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 sm:gap-6 text-white">
+            <div className="w-12 h-12 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center shrink-0">
+              <TrendingUp className="w-6 h-6 text-[#D6C9EF]" />
+            </div>
+            <div>
+              <p className="text-xs sm:text-sm text-white/90 leading-relaxed mb-4">
+                Our mission is to provide a comprehensive education that
+                nurtures academic excellence, personal growth, and social
+                responsibility.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <span className="px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] font-bold tracking-wider uppercase text-white/90">
+                  HOLISTIC GROWTH
+                </span>
+                <span className="px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] font-bold tracking-wider uppercase text-white/90">
+                  INNOVATION
+                </span>
+              </div>
             </div>
           </div>
         </div>

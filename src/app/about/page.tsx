@@ -1,9 +1,7 @@
 import About from "@/components/about/about";
 import OurDesc from "@/components/about/our-desc";
-import AdmissionEnquiry from "@/components/admission-enquiry";
 import Banner from "@/components/banner";
 import Branches from "@/components/branches";
-import Video from "@/components/video";
 import AccountDetails from "@/components/academics/account-details";
 
 
@@ -19,8 +17,6 @@ export default function Home() {
       <OurDesc />
       <AccountDetails />
       <Branches />
-      <Video source="/assets/image/rnikhet.mp4" />
-      <AdmissionEnquiry />
 
     </main>
   );

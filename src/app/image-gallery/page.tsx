@@ -72,22 +72,19 @@ const Page = () => {
             Reset Filter <ListRestart size={20} className="ml-2" />
           </Button>
         </div>
-        <div className="container grid py-10 md:py-14 grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 p-4">
-          {filteredImages.reverse().map((item) => (
+        <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[...filteredImages].reverse().map((item) => (
             <Link href={`/image-gallery/${item?.id}`} key={item?.id}>
-              <div
-                key={item.id}
-                className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow"
-              >
-                <img
-                  src={item?.banner.url}
-                  alt={item?.heading}
-                  width={500}
-                  height={500}
-                  className="w-full h-48 object-cover"
-                />
-                <div className="p-4">
-                  <h2 className="text-xl font-semibold text-gray-800">
+              <div className="bg-white rounded-2xl border border-[#F0ECF8] shadow-[0_10px_30px_-10px_rgba(43,30,84,0.08)] overflow-hidden hover:-translate-y-1 transition-all duration-300 group h-full flex flex-col">
+                <div className="aspect-[4/3] w-full overflow-hidden bg-gray-100">
+                  <img
+                    src={item?.banner.url}
+                    alt={item?.heading}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-5 flex-1 flex items-center">
+                  <h2 className="text-base font-extrabold text-[#2B1E54] group-hover:text-[#F15A5A] transition-colors line-clamp-2">
                     {item?.heading}
                   </h2>
                 </div>

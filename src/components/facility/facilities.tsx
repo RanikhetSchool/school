@@ -1,12 +1,18 @@
-import Image from "next/image";
 import React from "react";
-import Heading2 from "../heading2";
 
-const facilitiesData = [
+interface FacilityItem {
+  id: string;
+  title: string;
+  description: string;
+  images: [string, string, string];
+}
+
+const FACILITIES: FacilityItem[] = [
   {
+    id: "library",
     title: "Library",
     description:
-      "The library is well stocked with books. Additionally, the subscription to newspapers and journals enhances students' knowledge, and the regular purchase of new books keeps the collection current. A diverse collection, including digital resources, would further enrich the learning experience. Comfortable reading spaces, knowledgeable library staff, and collaboration with teachers are crucial elements for fostering a positive environment. Implementing information literacy programs, organizing library events, and considering extended hours are also commendable practices that contribute to a thriving and dynamic library setting. Overall, your commitment to maintaining an engaging library bodes well for promoting a love of reading and supporting academic pursuits within the school community.",
+      "Our school library houses over 3,000 books covering academics, literature, reference materials, and competitive exam guides, along with daily newspapers and periodicals. With comfortable reading spaces, knowledgeable library staff, and regular book updates, it provides a quiet, welcoming environment that fosters independent study and a lifelong love of reading.",
     images: [
       "/assets/image/lib r.jpg",
       "/assets/image/lib r 1.jpg",
@@ -14,9 +20,10 @@ const facilitiesData = [
     ],
   },
   {
+    id: "laboratory",
     title: "Laboratory",
     description:
-      "The school boasts well-equipped science laboratories, integral to the curriculum's scientific components. These laboratories are extensively utilized to support hands-on learning experiences, employing practical experiments whenever feasible to enrich students' understanding of scientific concepts.",
+      "The school boasts well-equipped science laboratories for Physics, Chemistry, and Biology that form an integral part of our curriculum. Designed to support hands-on, inquiry-driven learning under faculty supervision, these laboratories allow students to conduct practical experiments that deepen their understanding of scientific concepts.",
     images: [
       "/assets/image/lab r.jpg",
       "/assets/image/lab r 1.jpg",
@@ -24,9 +31,10 @@ const facilitiesData = [
     ],
   },
   {
+    id: "computer-lab",
     title: "Computer Lab",
     description:
-      "The school features a spacious and well-equipped computer lab, complemented by a dedicated computer lecture room. Students benefit from ample hands-on experience with computers, recognizing the contemporary demand for technological proficiency. To meet this demand, the lab is equipped with the latest hardware and software. Furthermore, the program's syllabus is regularly updated to align with current technological advancements, ensuring students are well-prepared for the evolving landscape of technology.",
+      "Featuring a spacious workstation area complemented by a dedicated computer lecture room, our computer lab provides students with ample hands-on experience. Equipped with modern hardware, updated software, and a regularly refreshed IT syllabus, the lab prepares learners with the technological fluency needed for today's digital world.",
     images: [
       "/assets/image/computer r.jpg",
       "/assets/image/comp r 1.jpg",
@@ -34,9 +42,10 @@ const facilitiesData = [
     ],
   },
   {
+    id: "school-bus",
     title: "School Bus Facility",
     description:
-      "The bus routes and stops will be decided keeping in mind convenience to as many as possible.The change in bus route can be done on request of the parents, provided it does not cause any inconvenience to any body else.The student should arrive at the stop 5 minutes prior to the arrival time of the bus.Buses will not wait for the late comers.The safety of the student till he/she boards the bus is totally parents responsibility.",
+      "Our school bus network covers thoughtfully planned routes and stops across Ranikhet for a safe, convenient daily commute. Route change requests from parents are considered whenever feasible without inconveniencing other riders. Buses operate strictly on schedule—students are requested to arrive 5 minutes before pickup, as buses cannot wait for latecomers.",
     images: [
       "/assets/image/bus r.jpg",
       "/assets/image/bus r 1.jpg",
@@ -44,9 +53,10 @@ const facilitiesData = [
     ],
   },
   {
+    id: "music-room",
     title: "Music Room",
     description:
-      "Acoustic Considerations: Proper acoustic treatment to minimize sound reflections and create an environment that enhances the quality of music production.Instruments: A variety of musical instruments based on the needs of the music program, such as pianos, guitars, drums, string instruments, and wind instruments.Music Stands: Adjustable and sturdy music stands for holding sheet music during practice and performances.Piano/Keyboard: An acoustic piano or electronic keyboard for accompaniment and practice.",
+      "Designed with acoustic considerations to minimize sound reflections and enhance rehearsal quality, our music room gives students a welcoming space to explore vocal and instrumental training. Equipped with pianos, keyboards, guitars, drums, and sturdy music stands, it supports both regular practice and stage performances.",
     images: [
       "/assets/image/music r.jpg",
       "/assets/image/music r 1.jpg",
@@ -54,9 +64,10 @@ const facilitiesData = [
     ],
   },
   {
+    id: "art-room",
     title: "Art Room",
     description:
-      "A quality music room in a school should prioritize acoustic design, soundproofing, and a diverse collection of well-maintained instruments. It should feature quality pianos/keyboards, amplification and recording equipment, and organized storage. Visual aids, and technology integration enhance the learning environment. ",
+      "Our bright, well-organized art room gives students the tools, workspace, and creative guidance to bring their ideas to life. From sketching and painting to seasonal crafts and exhibition projects, the studio encourages imagination, visual expression, fine motor skills, and artistic confidence across every grade.",
     images: [
       "/assets/image/art r.jpg",
       "/assets/image/art r 1.jpg",
@@ -67,50 +78,89 @@ const facilitiesData = [
 
 const Facilities = () => {
   return (
-    <section className="bg-[#FAF8FD] py-16 lg:py-24">
+    <section className="bg-[#FAF8FD] py-14 sm:py-16 lg:py-20">
       <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16">
-        <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="w-10 h-1 bg-[#F15A5A] rounded-full mx-auto mb-3" />
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
-            Our Facilities
-          </h2>
-          <p className="text-xs sm:text-sm text-[#5A5570] mt-2.5">
-            Modern infrastructure and dedicated spaces designed to support
-            academic, creative, and physical growth.
+        {/* Centered Header */}
+        <header className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+          <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#2B1E54] tracking-tight">
+            Our School Facilities
+          </h1>
+          <div className="w-14 h-[3px] bg-[#E83A3A] rounded-full mx-auto mt-3.5 mb-4" />
+          <p className="text-sm sm:text-base text-[#5A5570] leading-relaxed">
+            Explore the modern facilities we offer to enhance the learning
+            experience of our students
           </p>
-        </div>
+        </header>
 
-        <div className="space-y-8">
-          {facilitiesData.map((facility, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-3xl p-6 sm:p-10 border border-[#F0ECF8] shadow-[0_12px_32px_-10px_rgba(43,30,84,0.06)]"
-            >
-              <span className="inline-block px-3.5 py-1 rounded-full bg-[#FDECEC] text-[#E04F5F] text-[10px] font-bold tracking-wider uppercase mb-3">
-                CAMPUS FACILITY
-              </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#2B1E54] tracking-tight mb-3">
-                {facility.title}
-              </h3>
-              <p className="text-xs sm:text-sm text-[#5A5570] leading-relaxed mb-6">
-                {facility.description}
-              </p>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-                {facility.images.map((image, imgIndex) => (
-                  <div
-                    key={imgIndex}
-                    className="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 shadow-sm group"
-                  >
+        {/* Alternating Facility Cards */}
+        <div className="space-y-8 sm:space-y-10">
+          {FACILITIES.map((facility, index) => {
+            const isReversed = index % 2 === 1;
+            const [primaryImg, secondaryImgOne, secondaryImgTwo] =
+              facility.images;
+
+            return (
+              <article
+                key={facility.id}
+                className="bg-white rounded-xl overflow-hidden shadow-[0_8px_30px_rgba(43,30,84,0.07)] border border-[#F0ECF8] grid grid-cols-1 md:grid-cols-2"
+              >
+                {/* Photo Collage Half */}
+                <div
+                  className={`grid grid-cols-2 gap-1 bg-white ${
+                    isReversed ? "md:order-2" : "md:order-1"
+                  }`}
+                >
+                  <div className="col-span-2 aspect-[16/9] overflow-hidden bg-[#ECE7F4]">
                     <img
-                      src={image}
-                      alt={`${facility.title} ${imgIndex + 1}`}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      src={primaryImg}
+                      alt={`${facility.title} main view`}
+                      loading={index === 0 ? "eager" : "lazy"}
+                      {...(index === 0
+                        ? ({ fetchPriority: "high" } as Record<string, string>)
+                        : {})}
+                      className="block w-full h-full object-cover"
                     />
                   </div>
-                ))}
-              </div>
-            </div>
-          ))}
+                  <div className="aspect-[16/9] overflow-hidden bg-[#ECE7F4]">
+                    <img
+                      src={secondaryImgOne}
+                      alt={`${facility.title} view 2`}
+                      loading="lazy"
+                      className="block w-full h-full object-cover"
+                    />
+                  </div>
+                  <div className="aspect-[16/9] overflow-hidden bg-[#ECE7F4]">
+                    <img
+                      src={secondaryImgTwo}
+                      alt={`${facility.title} view 3`}
+                      loading="lazy"
+                      className="block w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+
+                {/* Text Content Half */}
+                <div
+                  className={`flex flex-col justify-center px-7 py-8 sm:px-10 sm:py-10 lg:px-14 lg:py-12 ${
+                    isReversed ? "md:order-1" : "md:order-2"
+                  }`}
+                >
+                  <div className="flex items-center gap-3.5 mb-4">
+                    <span
+                      aria-hidden="true"
+                      className="w-1 h-7 sm:h-8 bg-[#E83A3A] rounded-full shrink-0"
+                    />
+                    <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1E54] tracking-tight">
+                      {facility.title}
+                    </h2>
+                  </div>
+                  <p className="text-sm sm:text-base lg:text-[17px] text-[#5A5570] leading-[1.75]">
+                    {facility.description}
+                  </p>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

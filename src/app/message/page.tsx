@@ -47,7 +47,7 @@ query MyQuery {
       <Banner
         title="Message"
         description="BEERSHIVA - CHAUKHUTIA"
-        source="/assets/image/aboutImage.jpg"
+        source="/assets/image/message-banner.jpg"
       />
       <FounderMessage messages={response.messages[0].messages} />
       <Branches />

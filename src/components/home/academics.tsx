@@ -8,7 +8,7 @@ const ACADEMIC_TABS = [
     label: "EARLY YEARS",
     badge: "NURSERY & KINDERGARTEN",
     title: "Early Years",
-    image: "/assets/image/early r.jpg",
+    image: "/assets/image/early-years.jpg",
     description:
       "In our Early Years program, we focus on providing a nurturing and stimulating environment for young learners. Through play-based learning and structured activities, we lay the foundation for cognitive, social, and emotional development.",
   },
@@ -17,7 +17,7 @@ const ACADEMIC_TABS = [
     label: "ELEMENTARY",
     badge: "CLASSES I – V",
     title: "Elementary School",
-    image: "/assets/image/elementry r.jpg",
+    image: "/assets/image/elementary-school.jpg",
     description:
       "At Beershiva School's Elementary School, we strive to ignite curiosity and passion for knowledge. Our curriculum blends academic rigor with creative exploration, encouraging students to discover their interests and develop essential skills.",
   },
@@ -26,7 +26,7 @@ const ACADEMIC_TABS = [
     label: "MIDDLE SCHOOL",
     badge: "CLASSES VI – VIII",
     title: "Middle School",
-    image: "/assets/image/middle r.jpg",
+    image: "/assets/image/middle-school.jpg",
     description:
       "In Middle School, we empower students to explore and excel academically while nurturing their personal growth. Our curriculum is designed to deepen their understanding of various subjects and develop critical thinking skills.",
   },
@@ -35,7 +35,7 @@ const ACADEMIC_TABS = [
     label: "HIGH SCHOOL",
     badge: "CLASSES IX – XII",
     title: "High School",
-    image: "/assets/image/high r.jpg",
+    image: "/assets/image/high-school.jpg",
     description:
       "At Beershiva School's High School, we focus on academic excellence and preparing students for future success. We challenge students to reach their full potential through a rigorous curriculum and personalized guidance.",
   },
@@ -44,7 +44,7 @@ const ACADEMIC_TABS = [
     label: "EXAMINATION",
     badge: "ASSESSMENT & EVALUATION",
     title: "Examination",
-    image: "/assets/image/examination r.jpg",
+    image: "/assets/image/examination-study.jpg",
     description:
       "Examinations at Beershiva School are conducted with a commitment to fairness, transparency, and academic integrity. We assess student progress and achievement through regular assessments, standardized tests, and project-based evaluations.",
   },

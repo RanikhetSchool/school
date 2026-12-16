@@ -70,14 +70,14 @@ const About = () => {
           <div className="grid grid-cols-2 gap-4 sm:gap-6 items-center">
             <div className="rounded-2xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(43,30,84,0.2)] border-4 border-white aspect-[3/4]">
               <img
-                src="/assets/image/abs 1.jpg"
+                src="/assets/image/about-us-campus.jpg"
                 alt="Beersheba School Campus"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="rounded-2xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(43,30,84,0.2)] border-4 border-white aspect-[3/4] mt-8 sm:mt-12">
               <img
-                src="/assets/image/abs 2.jpg"
+                src="/assets/image/about-us-students.jpg"
                 alt="Beersheba School Students"
                 className="w-full h-full object-cover"
               />

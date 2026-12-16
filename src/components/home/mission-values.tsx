@@ -49,7 +49,7 @@ const MissionAndValues = () => {
           {/* Row 1: OUR VISION Image */}
           <div className="lg:col-span-3 relative rounded-2xl overflow-hidden min-h-[240px]">
             <img
-              src="/assets/image/vision r.jpg"
+              src="/assets/image/vision-students.jpg"
               alt="Our Vision"
               className="w-full h-full object-cover"
             />
@@ -76,7 +76,7 @@ const MissionAndValues = () => {
           {/* Row 2: OUR MISSION Image */}
           <div className="lg:col-span-5 relative rounded-2xl overflow-hidden min-h-[220px]">
             <img
-              src="/assets/image/mission r.jpg"
+              src="/assets/image/mission-lab.jpg"
               alt="Our Mission"
               className="w-full h-full object-cover"
             />

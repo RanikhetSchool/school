@@ -11,7 +11,7 @@ const About = () => {
           <div className="relative w-full max-w-[440px] aspect-square">
             <div className="absolute -top-4 -left-4 w-full h-full rounded-2xl border border-dashed border-[#F3C6C6] pointer-events-none" />
             <img
-              src="/assets/image/about (1).png"
+              src="/assets/image/about-campus.jpg"
               alt="Beersheba School Campus"
               className="relative z-10 w-full h-full object-cover rounded-2xl shadow-[0_24px_60px_-15px_rgba(43,30,84,0.18)]"
             />

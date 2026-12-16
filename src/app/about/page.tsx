@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <main className="">
       <Banner
-        source="/assets/image/ABOUT.jpg"
+        source="/assets/image/about-banner.jpg"
         title="About School"
         description="Beershiva - Ranikhet"
       />

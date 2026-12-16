@@ -17,8 +17,8 @@ const Footer = () => {
       {/* Top CTA Banner */}
       <div className="relative overflow-hidden bg-[#2B1E54]">
         <img
-          src="/assets/image/vision r.jpg"
-          alt="Beersheba School Classroom"
+          src="/assets/image/footer-campus.jpg"
+          alt="Beersheba School Campus"
           className="absolute inset-0 w-full h-full object-cover opacity-20"
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 py-16 lg:py-24 text-center text-white">

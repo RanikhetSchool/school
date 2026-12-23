@@ -84,22 +84,22 @@ const Video = ({ featured }: { featured: FeaturedItem[] }) => {
             </div>
 
             {/* Heading */}
-            <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-[#2B1E54]">
-              Leading School
+            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-[#2B1E54]">
+              Empowering Ranikhet
               <span className="block mt-1">
-                <span className="text-[#F15A5A]">in City</span> Since 1994
+                <span className="text-[#F15A5A]">Learners</span> Since 1994
               </span>
-            </h2>
+            </h1>
 
             {/* Accent Bar */}
             <div className="w-12 h-1 bg-[#F15A5A] rounded-full mt-4 mb-6" />
 
             {/* Description */}
             <p className="text-[#5A5570] text-sm sm:text-[15px] leading-relaxed max-w-xl mb-8">
-              Empowering minds and inspiring futures for over three decades,
-              Beersheba Senior Secondary School in Ranikhet stands as a beacon
-              of educational excellence—nurturing confident, compassionate, and
-              capable learners through academic rigor and holistic development.
+              Serving students for over three decades, Beershiva Senior
+              Secondary School in Chilianaula, Ranikhet provides a structured
+              CBSE education—nurturing confident, compassionate, and capable
+              learners through academic discipline and holistic development.
             </p>
 
             {/* 3 Stat Cards */}

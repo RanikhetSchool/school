@@ -21,9 +21,9 @@ const OurDesc = () => {
             Milestones of Excellence
           </h2>
           <p className="text-xs sm:text-sm text-[#5A5570] mt-3 leading-relaxed">
-            At Beersheba School, we take pride in our rich legacy of excellence,
-            supported by a vibrant community of alumni, advanced facilities, and
-            a comprehensive library.
+            At Beershiva School, Ranikhet, we take pride in over three decades
+            of academic growth, supported by our alumni community, dedicated
+            faculty, and well-stocked library.
           </p>
         </div>
 
@@ -32,11 +32,10 @@ const OurDesc = () => {
         </div>
 
         <p className="max-w-4xl mx-auto text-center text-xs sm:text-sm text-[#5A5570] leading-relaxed mt-8">
-          Beersheba School, located in Ranikhet, was established in the heart of
-          the city with an initial enrollment of only 60 children. This
-          co-educational English Medium school was founded by the late Shri. and
-          Smt. N.N.D. Bhatt, whose unwavering efforts shaped the institution&apos;s
-          growth and legacy.
+          Founded in 1994 in Ranikhet with an initial enrollment of 60
+          children, this co-educational English-medium school was established by
+          the late Shri and Smt. N. N. D. Bhatt, whose dedication shaped the
+          institution&apos;s growth and legacy.
         </p>
 
         {/* School Information Table Card */}
@@ -70,7 +69,7 @@ const OurDesc = () => {
               Our Mission
             </h3>
             <p className="text-xs sm:text-sm text-[#4A4363] leading-relaxed">
-              At Beershiva Sr. Sec School, Ranikhet, our mission is to foster a
+              At Beershiva Sr. Sec. School, Ranikhet, our mission is to foster a
               nurturing and inclusive learning environment that empowers students
               to reach their full potential. We strive to instill a passion for
               learning, critical thinking skills, and values that prepare our
@@ -86,7 +85,7 @@ const OurDesc = () => {
               Our Vision
             </h3>
             <p className="text-xs sm:text-sm text-white/85 leading-relaxed">
-              Our vision at Beershiva Sr. Sec School, Ranikhet, is to be a
+              Our vision at Beershiva Sr. Sec. School, Ranikhet, is to be a
               beacon of educational excellence, recognized for our commitment to
               academic rigor, innovation, and character development. We envision
               a vibrant community where students are inspired to excel

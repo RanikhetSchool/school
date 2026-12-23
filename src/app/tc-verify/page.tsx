@@ -46,7 +46,7 @@ const TcVerifyPage = () => {
 
           <p className="text-xs sm:text-sm text-white/80 max-w-lg mx-auto mt-4 leading-relaxed">
             Instantly verify the authenticity of Transfer Certificates issued by
-            Beersheba Senior Secondary School, Ranikhet.
+            Beershiva Senior Secondary School, Ranikhet.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
@@ -154,9 +154,9 @@ const TcVerifyPage = () => {
         <div className="mt-6 bg-[#F4F5F8] rounded-2xl p-4 flex items-start gap-3 text-xs text-[#5A5570] leading-relaxed">
           <ShieldCheck className="w-4 h-4 text-[#6B6580] shrink-0 mt-0.5" />
           <p>
-            This verification system is provided by Beersheba Senior Secondary
-            School for official use. For any discrepancies, please contact the
-            school office directly.
+            This verification system is provided by Beershiva Senior Secondary
+            School, Ranikhet for official use. For any discrepancies, please
+            contact the school office directly.
           </p>
         </div>
       </section>

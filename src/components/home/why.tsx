@@ -84,7 +84,7 @@ const Why = () => {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
-            Why Beersheba School
+            Why Beershiva School
           </h2>
           <div className="w-10 h-1 bg-[#F15A5A] rounded-full mx-auto mt-3 mb-4" />
           <p className="text-xs sm:text-sm text-[#6B6580] leading-relaxed">

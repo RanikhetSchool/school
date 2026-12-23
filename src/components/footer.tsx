@@ -18,7 +18,7 @@ const Footer = () => {
       <div className="relative overflow-hidden bg-[#2B1E54]">
         <img
           src="/assets/image/footer-campus.jpg"
-          alt="Beersheba School Campus"
+          alt="Beershiva School Campus"
           className="absolute inset-0 w-full h-full object-cover opacity-20"
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 py-16 lg:py-24 text-center text-white">
@@ -32,8 +32,8 @@ const Footer = () => {
 
           <p className="text-xs sm:text-sm text-white/80 max-w-xl mx-auto mb-8 leading-relaxed">
             Give your child a strong academic foundation, values-driven
-            mentoring, and holistic growth at Beersheba Senior Secondary School,
-            Ranikhet.
+            mentoring, and holistic growth at Beershiva Senior Secondary School,
+            Chilianaula, Ranikhet.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -66,14 +66,14 @@ const Footer = () => {
             <Link href="/" className="inline-block mb-4">
               <img
                 src="/assets/image/logo-1.jpg"
-                alt="Beersheba School Logo"
+                alt="Beershiva School Logo"
                 className="h-12 w-auto object-contain"
               />
             </Link>
             <p className="text-xs text-[#6B6580] leading-relaxed max-w-xs mb-5">
               Empowering students since 1994 with academic excellence,
-              values-driven mentoring, and holistic development in Ranikhet,
-              Uttarakhand.
+              values-driven mentoring, and holistic development in Chilianaula,
+              Ranikhet, Uttarakhand.
             </p>
             <div className="flex items-center gap-2.5">
               <Link
@@ -86,18 +86,13 @@ const Footer = () => {
                 <Instagram className="w-4 h-4" />
               </Link>
               <Link
-                href="/"
+                href="https://www.facebook.com/nndmbeershivaschoolranikhet?mibextid=ZbWKwL"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="w-9 h-9 rounded-full bg-[#F4F1FA] text-[#2B1E54] hover:bg-[#3B236E] hover:text-white flex items-center justify-center transition-colors"
               >
                 <Facebook className="w-4 h-4" />
-              </Link>
-              <Link
-                href="/"
-                aria-label="YouTube"
-                className="w-9 h-9 rounded-full bg-[#F4F1FA] text-[#2B1E54] hover:bg-[#3B236E] hover:text-white flex items-center justify-center transition-colors"
-              >
-                <Youtube className="w-4 h-4" />
               </Link>
             </div>
           </div>
@@ -156,10 +151,18 @@ const Footer = () => {
             <ul className="space-y-2.5 text-xs sm:text-sm text-[#5A5570]">
               <li>
                 <Link
-                  href="/contact-us"
+                  href="/registeration"
                   className="hover:text-[#F15A5A] transition-colors"
                 >
                   Admissions
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/fees"
+                  className="hover:text-[#F15A5A] transition-colors"
+                >
+                  Fee &amp; Bank Details
                 </Link>
               </li>
               <li>
@@ -224,7 +227,7 @@ const Footer = () => {
       <div className="bg-[#3B236E] text-white/90 text-xs py-4">
         <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 flex flex-col sm:flex-row items-center justify-between gap-2">
           <p>
-            &copy; 2026 Beersheba Senior Secondary School, Ranikhet. All Rights
+            &copy; 2026 Beershiva Senior Secondary School, Ranikhet. All Rights
             Reserved.
           </p>
           <p>

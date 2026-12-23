@@ -246,7 +246,7 @@ const ToppersResult = () => {
                 Sports &amp; Cultural Honours
               </h4>
               <p className="text-xs sm:text-sm text-[#5A5570] leading-relaxed">
-                Representing Beersheba Ranikhet at inter-school and
+                Representing Beershiva Ranikhet at inter-school and
                 district-level athletics, team sports, music, and cultural
                 festivals.
               </p>

@@ -12,7 +12,7 @@ const About = () => {
             <div className="absolute -top-4 -left-4 w-full h-full rounded-2xl border border-dashed border-[#F3C6C6] pointer-events-none" />
             <img
               src="/assets/image/about-campus.jpg"
-              alt="Beersheba School Campus"
+              alt="Beershiva Senior Secondary School Campus in Chilianaula, Ranikhet"
               className="relative z-10 w-full h-full object-cover rounded-2xl shadow-[0_24px_60px_-15px_rgba(43,30,84,0.18)]"
             />
           </div>
@@ -25,19 +25,18 @@ const About = () => {
           </span>
 
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight mb-5">
-            Beersheba School
+            Beershiva School, Ranikhet
           </h2>
 
           <p className="text-[#5A5570] text-sm sm:text-[15px] leading-relaxed mb-8">
-            Founded in 1994, in Ranikhet by the late Shri and Smt. N. N. D.
-            Bhatt, Beersheba School has evolved from 60 students to a leading
-            educational institution. Our co-educational, English-medium school
-            offers diverse courses including Humanities, Commerce, AI, Coding,
-            Yoga, and Science. We boast modern facilities like state-of-the-art
-            labs, a comprehensive library, and advanced computer labs. We are
-            dedicated to holistic development, integrating sports, arts, and
-            extracurricular activities to prepare students for future
-            challenges.
+            Founded in 1994 in Chilianaula, Ranikhet by the late Shri and Smt.
+            N. N. D. Bhatt, Beershiva School has grown from 60 students to an
+            established CBSE-affiliated senior secondary institution. Our
+            co-educational, English-medium school offers Science, Commerce, and
+            Humanities streams alongside AI, Coding, and Yoga. With
+            well-equipped science labs, a stocked library, and computer labs, we
+            integrate academics, sports, and arts to prepare students for
+            future challenges.
           </p>
 
           <Link

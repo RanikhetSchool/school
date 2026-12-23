@@ -3,7 +3,7 @@ import React from "react";
 
 const announcements = [
   "Online Registration Open — Apply Now",
-  "CBSE Affiliated • Beersheba Senior Secondary School, Ranikhet",
+  "CBSE Affiliated • Beershiva Senior Secondary School, Ranikhet",
   "Admissions Open for Session 2026-2027 (Play Group to Class XII)",
 ];
 

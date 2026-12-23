@@ -12,25 +12,25 @@ const About = () => {
             <span>ABOUT US • EST. 1994</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
-            Beersheba School
-          </h2>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#2B1E54] tracking-tight">
+            Beershiva Sr. Sec. School
+          </h1>
           <div className="w-12 h-1 bg-[#F15A5A] rounded-full mt-3 mb-6" />
 
           <p className="text-[#5A5570] text-sm sm:text-[15px] leading-relaxed mb-4">
-            Established in the heart of Ranikhet, Beersheba Sr. Sec. School
+            Established in Chilianaula, Ranikhet, Beershiva Sr. Sec. School
             began its journey in 1994 under the visionary leadership of the late
-            Shri. and Smt. N.N.D. Bhatt. Starting with just 60 students, their
-            dedication and inspiration have been pivotal in shaping the
-            school&apos;s growth and commitment to educational excellence.
+            Shri and Smt. N. N. D. Bhatt. Starting with 60 students, their
+            dedication and guidance shaped the school&apos;s growth and
+            commitment to educational excellence.
           </p>
 
           <p className="text-[#5A5570] text-sm sm:text-[15px] leading-relaxed mb-8">
-            Over the decades, Beershiva Sr. Sec. School has expanded to
-            accommodate a diverse student body and a dedicated faculty committed
-            to holistic development. Affiliated with CBSE and adhering to state
-            government norms, we uphold rigorous standards in education to
-            prepare students for a successful future.
+            Over the decades, Beershiva Sr. Sec. School has grown to serve a
+            diverse student body with a dedicated faculty committed to holistic
+            development. Affiliated with CBSE (Affiliation No. 3530115) and
+            adhering to state government norms, we uphold structured academic
+            standards to prepare students for a successful future.
           </p>
 
           {/* Quick Stats */}
@@ -71,14 +71,14 @@ const About = () => {
             <div className="rounded-2xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(43,30,84,0.2)] border-4 border-white aspect-[3/4]">
               <img
                 src="/assets/image/about-us-campus.jpg"
-                alt="Beersheba School Campus"
+                alt="Beershiva School Campus"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="rounded-2xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(43,30,84,0.2)] border-4 border-white aspect-[3/4] mt-8 sm:mt-12">
               <img
                 src="/assets/image/about-us-students.jpg"
-                alt="Beersheba School Students"
+                alt="Beershiva School Students"
                 className="w-full h-full object-cover"
               />
             </div>

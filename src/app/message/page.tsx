@@ -1,9 +1,17 @@
+import type { Metadata } from "next";
 import Banner from "@/components/banner";
 import Branches from "@/components/branches";
 import FounderMessage from "@/components/message/founder-message";
 import Video from "@/components/video";
 import { server_query_function } from "@/lib/graphql";
 import React from "react";
+
+export const metadata: Metadata = {
+  title: "Leadership Messages",
+  description:
+    "Read messages from the Founder and school leadership at Beershiva Senior Secondary School, Chilianaula, Ranikhet.",
+  alternates: { canonical: "/message" },
+};
 
 const page = async () => {
   const query = `
@@ -46,12 +54,12 @@ query MyQuery {
     <>
       <Banner
         title="Message"
-        description="BEERSHIVA - CHAUKHUTIA"
+        description="Beershiva - Ranikhet"
         source="/assets/image/message-banner.jpg"
       />
       <FounderMessage messages={response.messages[0].messages} />
       <Branches />
-      <Video source="/assets/image/Beersheba Senior Secondary School, Haldwani-(1080p) (1).mp4" />
+      <Video source="/assets/image/rnikhet.mp4" />
     </>
   );
 };

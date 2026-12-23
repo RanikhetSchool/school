@@ -1,36 +1,37 @@
-// @ts-nocheck
+import type { Metadata } from "next";
 import Banner from "@/components/banner";
 import ContactUsCard from "@/components/contact-us/contact-us-card";
 import React from "react";
 
-const page = () => {
+export const metadata: Metadata = {
+  title: "Contact & Admissions Enquiry",
+  description:
+    "Contact Beershiva Senior Secondary School in Chilianaula, Ranikhet for admissions enquiries, campus visits, and parent support.",
+  alternates: { canonical: "/contact-us" },
+};
+
+const ContactUsPage = () => {
   return (
-    <>
+    <main>
       <Banner
         source="/assets/image/aboutImage.jpg"
         title="Contact Us"
         description="Beershiva - Ranikhet"
       />
       <ContactUsCard />
-      <div
-        style={{
-          width: "100%",
-        }}
-      >
+      <div className="w-full">
         <iframe
+          title="Beershiva Senior Secondary School, Chilianaula, Ranikhet Map"
           width="100%"
           height="400"
-          frameborder="0"
-          scrolling="no"
-          marginheight="0"
-          marginwidth="0"
-          src="https://maps.google.com/maps?width=100%25&amp;height=400&amp;hl=en&amp;q=6GMJ+RM8,%20Civil%20Lines,%20National%20Highway%2087,%20Haldwani,%20Uttarakhand%20263139+(School%20Map)&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
-        >
-          <a href="https://www.gps.ie/">gps vehicle tracker</a>
-        </iframe>
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          className="border-0 w-full block"
+          src="https://maps.google.com/maps?width=100%25&amp;height=400&amp;hl=en&amp;q=Beershiva%20Senior%20Secondary%20School,%20Chilianaula,%20Ranikhet,%20Uttarakhand&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+        />
       </div>
-    </>
+    </main>
   );
 };
 
-export default page;
+export default ContactUsPage;

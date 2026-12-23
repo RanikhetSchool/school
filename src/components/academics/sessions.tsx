@@ -4,20 +4,18 @@ import Heading3 from "../heading3";
 const Sessions = () => {
   return (
     <section className="container p-5 lg:p-10">
-      <Heading3 title="Session 2024-2025" />
+      <Heading3 title="Session 2026-2027" />
       <div className="lg:p-10">
         <p className="text-gray-600">
           At{" "}
           <span className="text-[#3B2565] font-semibold">
             Beershiva School,
           </span>{" "}
-           Ranikhet we stand for respect towards a learner. Our aim is to
-          impart to our student’s superior education in a safe environment which
-          is conducive for creating academic and co-curricular excellence and
-          empower our students with skills as critical thinking, problem
-          solving, cognitive and somatic abilities to shape them as versatile
-          individuals who are paragons of collaboration and teamwork, creativity
-          and imagination.
+          Ranikhet we stand for respect towards every learner. Our aim is to
+          impart quality education in a safe environment that fosters academic
+          and co-curricular growth—empowering students with critical thinking,
+          problem solving, collaboration, creativity, and practical digital
+          skills.
         </p>
 
         <div className="overflow-x-auto lg:max-w-4xl mx-auto">

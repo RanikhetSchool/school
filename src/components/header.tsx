@@ -13,7 +13,7 @@ const Header = () => {
         <Link href="/" className="shrink-0">
           <img
             src="/assets/image/logo-1.jpg"
-            alt="Beersheba Senior Secondary School Ranikhet"
+            alt="Beershiva Senior Secondary School Ranikhet"
             width={240}
             height={60}
             className="h-11 lg:h-12 w-auto object-contain"

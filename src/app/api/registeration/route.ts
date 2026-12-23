@@ -1,10 +1,8 @@
-
 import { GoogleAuth } from "google-auth-library";
 import { google } from "googleapis";
 import { NextResponse } from "next/server";
 
-export async function POST(req: Request, res: Response) {
-  console.log("🟢🟢🟢🟢🟢🟢Requesting...");
+export async function POST(req: Request) {
   const auth = new GoogleAuth({
     scopes: "https://www.googleapis.com/auth/spreadsheets",
     projectId: "beersheba-school",
@@ -20,58 +18,55 @@ export async function POST(req: Request, res: Response) {
 
   const service = google.sheets({ version: "v4", auth });
 
-  let range = ["Ranikhet!A:M"];
+  const range = "Ranikhet!A:L";
 
   try {
     const body = await req.json();
     const {
-      classes,
-      name,
-      fatherName,
-      motherName,
-      gender,
-      email,
-      phoneNumber,
-      category,
-      lastSchoolName,
-      fatherOccupation,
-      motherOccupation,
-      annualIncome,
-      referedBy,
+      classes = "",
+      name = "",
+      dob = "",
+      gender = "",
+      fatherName = "",
+      motherName = "",
+      phoneNumber = "",
+      motherPhoneNumber = "",
+      email = "",
+      category = "",
+      lastSchoolName = "",
+      referedBy = "",
     } = body;
 
-    let values = [
+    const values = [
       [
         classes,
         name,
+        dob,
+        gender,
         fatherName,
         motherName,
-        gender,
-        email,
         phoneNumber,
+        motherPhoneNumber,
+        email,
         category,
         lastSchoolName,
-        fatherOccupation,
-        motherOccupation,
-        annualIncome,
         referedBy,
       ],
     ];
 
-    const resource = {
-      values,
-    };
-    //@ts-ignore
     const result = await service.spreadsheets.values.append({
       spreadsheetId,
       range,
       valueInputOption: "USER_ENTERED",
-      resource,
+      requestBody: { values },
     });
 
     return NextResponse.json({ result });
   } catch (err) {
-    //@ts-ignore
-    throw new Error(err);
+    console.error("Registration submission failed:", err);
+    return NextResponse.json(
+      { error: "Failed to submit registration." },
+      { status: 500 }
+    );
   }
 }

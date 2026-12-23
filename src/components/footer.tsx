@@ -23,7 +23,7 @@ const Footer = () => {
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 py-16 lg:py-24 text-center text-white">
           <span className="inline-block px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-[10px] font-bold tracking-widest uppercase text-white/90 mb-5">
-            ADMISSIONS OPEN • SESSION 2026-2027
+            ADMISSIONS OPEN • SESSION 2027-2028
           </span>
 
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-4">

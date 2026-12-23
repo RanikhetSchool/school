@@ -4,7 +4,7 @@ import Heading3 from "../heading3";
 const Sessions = () => {
   return (
     <section className="container p-5 lg:p-10">
-      <Heading3 title="Session 2026-2027" />
+      <Heading3 title="Session 2027-2028" />
       <div className="lg:p-10">
         <p className="text-gray-600">
           At{" "}

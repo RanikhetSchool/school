@@ -158,7 +158,7 @@ const RegisterationForm = () => {
     <section className="container p-4 sm:p-6 lg:p-10">
       <Heading3 title="Admission Registration Form" />
       <p className="text-center text-xs sm:text-sm text-[#5A5570] max-w-2xl mx-auto mt-3">
-        Apply for Session 2026–2027 (Nursery to Class XII) at Beershiva Senior
+        Apply for Session 2027–2028 (Nursery to Class XII) at Beershiva Senior
         Secondary School, Chilianaula, Ranikhet. Our admissions office responds
         within 1–2 working days.
       </p>
